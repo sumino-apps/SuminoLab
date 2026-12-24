@@ -73,3 +73,30 @@ Ordered from **least detailed** (top priority for heavy deep research) to **most
 | --- | --- | --- | --- | --- |
 | 15 | `gps-map-camera` | `D:\Gps-Camera-Sumino` | 234 lines (27.0 KB) | Deep complete |
 | 16 | `insaver` | `D:\IsSave-Sumino` | 398 lines (51.9 KB) | Deep complete |
+
+### Pre-Build New Project Ideas (Evaluated Before UI/Code)
+| # | Idea | Scope | Status |
+| --- | --- | --- | --- |
+| 17 | `ai-photo-editor` | Hair, outfit, background & portrait transformation | Pre-build 7-file pack complete (Conditional NO-GO broad / Niche-only GO) |
+| 18 | `ai-image-enhancer` | Upscaling, restoration, deblur & sharpen | Pre-build 7-file pack complete (Conditional GO — Hybrid on-device + paid cloud) |
+| 19 | `route-planner-distance-tools` | Google API-based multi-stop route planner & distance tools | Pre-build 7-file pack complete (Conditional NO-GO free Google API / GO w/ `$0` distance + paid route gate) |
+| 20 | `ai-expense-manager` | AI expense & budget tracker | Pre-build 7-file pack complete (Conditional GO — on-device OCR + Notification Listener, skip `READ_SMS`) |
+| 21 | `document-scanner` | Mobile PDF & document scanner | Pre-build 7-file pack complete (Conditional NO-GO standalone — too commoditized by Drive/Adobe Scan) |
+| 22 | `period-cycle-tracker` | Offline period & cycle tracker | Pre-build 7-file pack complete (Conditional GO — zero-account/zero-ad-tracker privacy wedge) |
+| 23 | `pregnancy-due-date-tracker` | Pregnancy week-by-week & due date tracker | Pre-build 7-file pack complete (Conditional NO-GO full suite / Lean utility-only) |
+| 24 | `habit-goal-planner` | Offline habit & daily goal planner | Pre-build 7-file pack complete (Conditional GO — HabitNow-style clean M3 + widgets + one-time Pro) |
+| 25 | `calorie-nutrition-calculator` | Calorie, macro & nutrition diary/calculator | Pre-build 7-file pack complete (Conditional NO-GO full diary w/o food DB / GO if USDA+OpenFoodFacts+free barcode) |
+| 26 | `screen-time-digital-wellbeing` | Screen time tracker, focus & Shorts/Reels blocker | Pre-build 7-file pack complete (Conditional GO — strict Play Accessibility policy gate) |
+| 27 | `smart-reminder-routine-planner` | Visual time-block routine & smart reminder planner | Pre-build 7-file pack complete (Conditional GO — Android-first Structured/Tiimo w/ free reminders) |
+| 28 | `photo-collage-maker-editor` | Photo grid/collage maker & editor | Pre-build 7-file pack complete (NO-GO standalone — commoditized by Canva & InCollage) |
+| 29 | `couples-relationship-app` | Couples widgets, memories & connection (`Couple360`/`Love8`) | Pre-build 7-file pack complete (Conditional GO — widgets/memories without buggy 24/7 GPS) |
+| 30 | `vehicle-maintenance-fuel-log` | Vehicle service, fuel, EV charging & digital glovebox log | Pre-build 7-file pack complete (Strong Conditional GO — offline-first + one-time Pro vs. Fuelio/Drivvo subs) |
+| 31 | `ar-ruler-floor-plan-maker` | ARCore room measurement & 2D/3D floor plan maker | Pre-build 7-file pack complete (Conditional GO pro/laser floor plan only — NO-GO generic AR ruler) |
+| 32 | `obd2-car-scanner-diagnostics` | Bluetooth/Wi-Fi OBD2 fault scanner & live ECU telemetry | Pre-build 7-file pack complete (Conditional GO — high buyer intent, needs clone tester & real hardware QA) |
+| 33 | `mileage-trip-logbook` | Automatic GPS business mileage & IRS/HMRC tax logbook | Pre-build 7-file pack complete (Conditional GO Tier-1 tax market only — high Play Background Location & OEM risk) |
+| 34 | `inventory-stock-manager` | Offline barcode/QR stock & warehouse manager | Pre-build 7-file pack complete (Strong Conditional GO — huge pricing gap under Sortly's `$49/mo` wall) |
+| 35 | `construction-calculator-estimator` | Construction material calculators + offline PDF quotes | Pre-build 7-file pack complete (STRONG GO — beats Joist's basement/rural cloud-failure gap with `$0` server cost) |
+| 36 | `medication-reminder-health-diary` | Pill reminders, refill schedules & vitals doctor PDF diary | Pre-build 7-file pack complete (Conditional GO — strict Play Health Apps Policy & OEM exact-alarm bar) |
+| 37 | `property-inspection-report-maker` | Room checklists, damage photos, Move-In/Out compare PDF | Pre-build 7-file pack complete (STRONG GO — highest B2B ARPU gap below `$22–$70/mo` SaaS) |
+| 38 | `wifi-network-analyzer` | Wi-Fi signal/channel & LAN device analyzer | Pre-build 7-file pack complete (NO-GO — Android 9–10+ scan/ARP/MAC blocks + 100% free zero-ad WiFiman) |
+| 39 | `field-service-manager` | Field service job scheduling, quotes & invoices | Pre-build 7-file pack complete (NO-GO full Jobber SaaS / Conditional GO solo offline work-order + invoice app) |

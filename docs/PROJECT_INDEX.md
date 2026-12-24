@@ -22,6 +22,29 @@ The developer-page response was an older cached snapshot. Following the individu
 | InkPad-Notes | [inkpad-notes](../inkpad-notes/MEMORY.md) |
 | Live Location Sharing (Beacon Live) | [live-location-sharing](../live-location-sharing/MEMORY.md) |
 | Next PDF | [next-pdf](../next-pdf/MEMORY.md) |
+| AI Photo Editor *(Pre-Build Idea)* | [ai-photo-editor](../ai-photo-editor/MEMORY.md) |
+| AI Image Enhancer *(Pre-Build Idea)* | [ai-image-enhancer](../ai-image-enhancer/MEMORY.md) |
+| Route Planner & Distance Tools *(Pre-Build Idea)* | [route-planner-distance-tools](../route-planner-distance-tools/MEMORY.md) |
+| AI Expense Manager *(Pre-Build Idea)* | [ai-expense-manager](../ai-expense-manager/MEMORY.md) |
+| Document Scanner *(Pre-Build Idea)* | [document-scanner](../document-scanner/MEMORY.md) |
+| Period & Cycle Tracker *(Pre-Build Idea)* | [period-cycle-tracker](../period-cycle-tracker/MEMORY.md) |
+| Pregnancy and Due Date Tracker *(Pre-Build Idea)* | [pregnancy-due-date-tracker](../pregnancy-due-date-tracker/MEMORY.md) |
+| Habit & Goal Planner *(Pre-Build Idea)* | [habit-goal-planner](../habit-goal-planner/MEMORY.md) |
+| Calorie & Nutrition Calculator *(Pre-Build Idea)* | [calorie-nutrition-calculator](../calorie-nutrition-calculator/MEMORY.md) |
+| Screen Time & Digital Wellbeing *(Pre-Build Idea)* | [screen-time-digital-wellbeing](../screen-time-digital-wellbeing/MEMORY.md) |
+| Smart Reminder & Routine Planner *(Pre-Build Idea)* | [smart-reminder-routine-planner](../smart-reminder-routine-planner/MEMORY.md) |
+| Photo Collage Maker & Editor *(Pre-Build Idea)* | [photo-collage-maker-editor](../photo-collage-maker-editor/MEMORY.md) |
+| Couples Relationship App *(Pre-Build Idea)* | [couples-relationship-app](../couples-relationship-app/MEMORY.md) |
+| Vehicle Maintenance & Fuel Log *(Pre-Build Idea)* | [vehicle-maintenance-fuel-log](../vehicle-maintenance-fuel-log/MEMORY.md) |
+| AR Ruler & Floor Plan Maker *(Pre-Build Idea)* | [ar-ruler-floor-plan-maker](../ar-ruler-floor-plan-maker/MEMORY.md) |
+| OBD2 Car Scanner & Diagnostics *(Pre-Build Idea)* | [obd2-car-scanner-diagnostics](../obd2-car-scanner-diagnostics/MEMORY.md) |
+| Mileage & Trip Logbook *(Pre-Build Idea)* | [mileage-trip-logbook](../mileage-trip-logbook/MEMORY.md) |
+| Inventory & Stock Manager *(Pre-Build Idea)* | [inventory-stock-manager](../inventory-stock-manager/MEMORY.md) |
+| Construction Calculator & Estimator *(Pre-Build Idea)* | [construction-calculator-estimator](../construction-calculator-estimator/MEMORY.md) |
+| Medication Reminder & Health Diary *(Pre-Build Idea)* | [medication-reminder-health-diary](../medication-reminder-health-diary/MEMORY.md) |
+| Property Inspection & Report Maker *(Pre-Build Idea)* | [property-inspection-report-maker](../property-inspection-report-maker/MEMORY.md) |
+| Wi-Fi & Network Analyzer *(Pre-Build Idea)* | [wifi-network-analyzer](../wifi-network-analyzer/MEMORY.md) |
+| Field Service Manager *(Pre-Build Idea)* | [field-service-manager](../field-service-manager/MEMORY.md) |
 
 ## Setup Scope
 
