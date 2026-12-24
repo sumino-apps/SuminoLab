@@ -5,7 +5,7 @@
 - **S1 — `D:\Blur-Camera` Docs:**
   - `MEMORY.md` — M0–M10 milestone status, live engine (MediaPipe + ML Kit `OverlayEffect`), no-biometric-templates rule, V1 free decision.
   - `MARKET_RESEARCH.md` — Enterprise redaction forecasts, sharenting/DPDP/YouTube demand drivers, Android/iOS competitor table, and gaps.
-  - `PLAY_STORE_RELEASE.md` — 16KB alignment, ML Kit `datatransport` Option A decision, Data Safety draft, Privacy Policy checklist, and 12-tester closed test.
+  - `PLAY_STORE_RELEASE.md` — 16KB alignment, ML Kit `datatransport` Option A decision, Data Safety draft, and Privacy Policy checklist.
   - `README.md` — Package `com.sumino.face.blur.camera` and tech stack (`minSdk 28`, `targetSdk 37`).
 
 ## What This Research Does Not Establish

@@ -41,7 +41,7 @@
 
 ## 4. Investment Decision (Should You Put Time & Money Into It?)
 
-**Short Answer: Do NOT spend on paid UA. Complete M10 release-readiness checks (16KB `.so` alignment, R8 validation, Privacy Policy rewrite, Data Safety form, 12-tester closed test) and measure 90-day organic traction.**
+**Short Answer: Do NOT spend on paid UA. Complete M10 release-readiness checks (16KB `.so` alignment, R8 validation, Privacy Policy rewrite, Data Safety form) and measure 90-day organic traction.**
 
 1. **Pre-Release Verification (`PLAY_STORE_RELEASE.md`):** Check release AAB in APK Analyzer for **16KB page alignment** (MediaPipe + ML Kit + CameraX + Media3), validate R8 on real devices, rewrite privacy policy URL to disclose ML Kit diagnostics + no-biometric-templates, and set up external upload keystore.
 2. **Pull 90-Day Post-Launch Data:** Track organic ASO installs (*blur face*, *face blur camera*, *privacy camera*), D1/D7/D30 retention, photo vs. video export ratio, and crash-free rate.

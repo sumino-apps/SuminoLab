@@ -16,7 +16,7 @@
 
 ## 3. Market Features: What Works vs. What Is Useless Bloat
 - **What Actually Works:** Fast 2–20 photo grid auto-layout, **seamless Instagram swipeable carousel splitter**, aspect-ratio presets (`1:1`, `4:5`, `9:16`), and clean border/corner spacing without watermarks.
-- **What Is Useless Bloat:** Heavy bloated graphic-design suites inside a collage app (overwhelming casual users), cringe/outdated 2015 clip-art stickers, forced watermarks on basic 2×2 grids, and full-screen video ads before every export.
+- **What Is Useless Bloat:** Heavy bloated graphic-design suites inside a collage app (overwhelming casual users), cringe/outdated clip-art stickers, forced watermarks on basic 2×2 grids, and full-screen video ads before every export.
 
 ## 4. Investment Decision
 **Do NOT invest time or money building a standalone Photo Collage Maker.** The category is a low-margin commodity dominated by *Canva* and *InCollage* (`4.8★`). Only revisit if bundled as a small utility feature inside a broader photo workflow.

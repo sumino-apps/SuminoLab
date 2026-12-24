@@ -12,7 +12,7 @@ This baseline reconciles Markdown documents from `D:\Blur-Camera` (`README.md`, 
 | **M5: Video Editor** | **Done** | One-pass `SequentialVideoFrames` analysis, per-face tracks, manual area + time range, sound, GPU export (already-masked camera videos open with Area + Sound only) |
 | **M6–M8: Gallery, Player, Settings** | **Done** | Room saved records, share-check warning (visible face check), ExoPlayer video player, detection/effect preview, quality, theme, feedback |
 | **M9: Crash Recovery** | **Removed** | Dropped |
-| **M10: Release Readiness** | **Open** | External keystore signing, R8 verification, **16KB `.so` alignment check** (MediaPipe + ML Kit), Privacy Policy rewrite, Data Safety form, 12-tester closed test |
+| **M10: Release Readiness** | **Open** | External keystore signing, R8 verification, **16KB `.so` alignment check** (MediaPipe + ML Kit), Privacy Policy rewrite, Data Safety form |
 
 ## Documented Feature Gaps vs. Competitors (`MARKET_RESEARCH.md` §4.2)
 

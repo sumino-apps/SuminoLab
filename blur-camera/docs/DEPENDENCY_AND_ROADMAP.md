@@ -13,5 +13,5 @@ Strategic assessment based on `D:\Blur-Camera` Markdown docs; application source
 
 ## Pre-Launch & 90-Day Roadmap
 
-1. **M10 Release Gate:** External upload keystore, R8 release validation on real phone + emulator, 16KB alignment check, Privacy Policy rewrite, Data Safety form, and 12-tester 14-day closed test.
+1. **M10 Release Gate:** External upload keystore, R8 release validation on real phone + emulator, 16KB alignment check, Privacy Policy rewrite, and Data Safety form.
 2. **Days 1–90 Post-Launch:** Track organic ASO installs, retention, and photo vs. video usage before scheduling V2 Pro extras (batch, license plates, editor emoji).
