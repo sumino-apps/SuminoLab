@@ -4,8 +4,8 @@ Actual live revenue, SKU prices, conversion, retention, and costs for `com.sumin
 
 ## Documented Existing Model (`CHANGELOG.md` & `privacy-copy-constraints.md`)
 
-- **Ads:** AdMob + Unity Ads (+ Meta mediation noted in `privacy-copy-constraints.md`; Yandex removed `15 Dec 2026`), App Open Ads, Banner Ads, and Rewarded Ads for feature unlocks, gated by Google UMP consent.
-- **In-App Purchases:** Lifetime Pro paywall (`08 Sep 2026` copy update) + Pro-gated smart camera features (palm gestures, smile capture, face blur) and premium sensor features.
+- **Ads:** AdMob + Unity Ads (+ Meta mediation noted in `privacy-copy-constraints.md`; Yandex removed), App Open Ads, Banner Ads, and Rewarded Ads for feature unlocks, gated by Google UMP consent.
+- **In-App Purchases:** Lifetime Pro paywall (copy update) + Pro-gated smart camera features (palm gestures, smile capture, face blur) and premium sensor features.
 
 ## Assessment of Monetization Options
 

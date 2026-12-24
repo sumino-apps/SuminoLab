@@ -1,6 +1,6 @@
 # Aqua Water Reminder: Go / No-Go & Investment Decision
 
-> **Context:** `com.sumino.aqua.water.reminder` (`D:\Aqua-Water-Reminder`) is an already-built, offline-first Material 3 hydration tracker (V2 completed through `19 Dec 2026`: Room v2 with `MIGRATION_1_2`, BHI-based Drink Types `countedMl`, Goal Estimator, Rest-Day Streak Protection, Timing Insights, Monthly Recaps, CSV + JSON Backup/Restore, Glance `2×2`/`4×2` Widgets, Quick Settings Tile, Launcher Shortcuts, `SmartReminderEngine`, `ReminderHealthChecker` OEM diagnostics, Two-Pane adaptive tablet UI, and all P0/P1 technical audit items resolved). Ads and Billing SDKs are declared for future use but inactive (100% free, `AD_ID` removed via `tools:node="remove"`, Firebase Analytics/Crashlytics consent-gated, mobile-only / Wear OS excluded).
+> **Context:** `com.sumino.aqua.water.reminder` (`D:\Aqua-Water-Reminder`) is an already-built, offline-first Material 3 hydration tracker (V2 completed: Room v2 with `MIGRATION_1_2`, BHI-based Drink Types `countedMl`, Goal Estimator, Rest-Day Streak Protection, Timing Insights, Monthly Recaps, CSV + JSON Backup/Restore, Glance `2×2`/`4×2` Widgets, Quick Settings Tile, Launcher Shortcuts, `SmartReminderEngine`, `ReminderHealthChecker` OEM diagnostics, Two-Pane adaptive tablet UI, and all P0/P1 technical audit items resolved). Ads and Billing SDKs are declared for future use but inactive (100% free, `AD_ID` removed via `tools:node="remove"`, Firebase Analytics/Crashlytics consent-gated, mobile-only / Wear OS excluded).
 
 ---
 
@@ -22,7 +22,7 @@
 
 ### Cons
 - **High 14-day habit churn risk:** Users frequently drop hydration logging after 2 weeks unless widgets/notifications stay effortless and non-spammy.
-- **Store listing & SDK disclosure alignment needed:** `MEMORY.md` notes Play header shows ads/IAP while `store listing 10 Dec 2026.md` says *"without ads"* and `PROJECT_OVERVIEW.md` notes ads/billing SDKs are declared for future use (inactive) while Firebase Analytics/Crashlytics run after consent. Play Console Data Safety, Health Apps declaration (if Goal Estimator / future Health Connect triggers it), and listing badges must match the binary 100%.
+- **Store listing & SDK disclosure alignment needed:** `MEMORY.md` notes Play header shows ads/IAP while `store-listing/` listing Markdown says *"without ads"* and `PROJECT_OVERVIEW.md` notes ads/billing SDKs are declared for future use (inactive) while Firebase Analytics/Crashlytics run after consent. Play Console Data Safety, Health Apps declaration (if Goal Estimator / future Health Connect triggers it), and listing badges must match the binary 100%.
 - **No Wear OS / Health Connect yet:** Heavy fitness users (*Hydro Coach*, *WaterMinder*) pay specifically for Wear OS complications and Health Connect `HydrationRecord` sync (`TECHNICAL_AUDIT_REPORT.md` confirms mobile-only scope currently).
 
 ---

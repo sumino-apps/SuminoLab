@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitor Analyzed: **Sortly**.
-- Evidence: Pre-build Play Store competitor, pricing-gap analysis, ML Kit barcode stack, and B2B willingness-to-pay research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, pricing-gap analysis, ML Kit barcode stack, and B2B willingness-to-pay research.
 
 ## Initial Concept
 

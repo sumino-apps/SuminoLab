@@ -44,7 +44,7 @@ Launch and grow **Aqua Water Reminder** as a **fast, offline-first, Material 3 h
 | --- | --- | --- |
 | Demand | Evergreen health/habit category (`10M+`–`50M+` leaders) | Strong organic potential |
 | Platform risk | Zero third-party social/API dependency; pure Room + AlarmManager + Glance | High independence |
-| Feasibility | V2 built (`19 Dec 2026`), P0/P1 audit items resolved | Complete R8 & test verification (`P2-8`) |
+| Feasibility | V2 built, P0/P1 audit items resolved | Complete R8 & test verification (`P2-8`) |
 | Policy exposure | Exact Alarm fallback, Health/Medical disclaimer, Firebase consent, store listing mismatch | Align Play header vs. "no ads" copy |
 | Monetization | Currently unmonetized (`$0`; SDKs declared but inactive) | Keep free for launch; optional IAP later |
 | Standalone fit | Distinct Android Material 3 & privacy leader | Strong GO |

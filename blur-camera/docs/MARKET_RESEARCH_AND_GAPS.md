@@ -32,7 +32,7 @@ Launch **Privacy Camera — Face Blur Camera** as a standalone, honest, on-devic
 
 ### 2. Where Demand Is Highest (By Country Tier)
 - **High-ARPU Primary Markets (Tier-1):** United States, UK, Ireland, EU, Canada, Australia. High awareness of sharenting risks (APA/UK/DPC studies), strict school photo guidance, and YouTube creator privacy rules; strong willingness to pay `$19.99/yr` for video privacy tools.
-- **High-Volume Emerging Markets (Tier-2 / Tier-3):** India (DPDP Act 2023 awareness among schools/coaching centers/businesses), Brazil, Indonesia, LATAM.
+- **High-Volume Emerging Markets (Tier-2 / Tier-3):** India (DPDP Act awareness among schools/coaching centers/businesses), Brazil, Indonesia, LATAM.
 
 ### 3. What Happens If You Target Tier-3 Countries?
 - **Pros:** Good organic installs for "blur face photo/video" and growing institutional privacy awareness (schools, coaching centers, small businesses).

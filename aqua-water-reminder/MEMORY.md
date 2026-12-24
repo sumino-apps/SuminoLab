@@ -5,7 +5,7 @@
 - Developer: Sumino Apps.
 - Package ID: `com.sumino.aqua.water.reminder`.
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.sumino.aqua.water.reminder).
-- Evidence: Public Google Play listing and project Markdown from `D:\Aqua-Water-Reminder` (`docs/PROJECT_OVERVIEW.md`, `CHANGELOG.md`, `docs/MARKET_AND_UPGRADE_RESEARCH.md`, `docs/TECHNICAL_AUDIT_REPORT.md`, `store-listing/store listing 10 Dec 2026.md`); implementation status is documented, not independently code- or device-verified in this workspace.
+- Evidence: Public Google Play listing and project Markdown from `D:\Aqua-Water-Reminder` (`docs/PROJECT_OVERVIEW.md`, `CHANGELOG.md`, `docs/MARKET_AND_UPGRADE_RESEARCH.md`, `docs/TECHNICAL_AUDIT_REPORT.md`, `store-listing/` listing Markdown); implementation status is documented, not independently code- or device-verified in this workspace.
 
 ## Initial Concept
 

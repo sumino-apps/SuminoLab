@@ -9,16 +9,16 @@
 **Verdict: Conditional GO (Creator Utility Product) — Clear the P0 Play Policy blockers (`READ_MEDIA_VIDEO`, `POST_NOTIFICATIONS`, `backup_rules.xml`, billing/Firebase alignment) and P1 mirror/OOM bugs first; do NOT spend on paid UA until Voice-Follow Scroll + Localization + 90-day metrics are validated.**
 
 - **Why GO:** Zero third-party social-media platform dependency; strong differentiation built directly against top 1-star competitor complaints (no watermarks ever, no forced account, free `Lexend`/`OpenDyslexic`, line-level retake, silence trimming, live BT/USB/phone mic VU meter, and no 60-second/750-char free cap).
-- **Why Conditional:** Two big realities: (1) Free native tools (*CapCut*, Instagram *Edits*/Reels camera) have made basic scrolling teleprompters a free commodity, so long-term paid conversion relies on **Voice-Follow Scroll**, **Auto Captions/SRT**, and **Localization**; and (2) `PRODUCTION_AND_MARKET_UPGRADE_AUDIT.md` (`2026-12-09`) flagged critical **P0 Play Policy blockers** (`READ_MEDIA_VIDEO`, unused `POST_NOTIFICATIONS`, empty `backup_rules.xml`, billing/ad/Firebase alignment) that must be verified resolved before scaling.
+- **Why Conditional:** Two big realities: (1) Free native tools (*CapCut*, Instagram *Edits*/Reels camera) have made basic scrolling teleprompters a free commodity, so long-term paid conversion relies on **Voice-Follow Scroll**, **Auto Captions/SRT**, and **Localization**; and (2) `PRODUCTION_AND_MARKET_UPGRADE_AUDIT.md` flagged critical **P0 Play Policy blockers** (`READ_MEDIA_VIDEO`, unused `POST_NOTIFICATIONS`, empty `backup_rules.xml`, billing/ad/Firebase alignment) that must be verified resolved before scaling.
 
 ---
 
 ## 2. Pros & Cons
 
 ### Pros
-- **Solves top creator complaints:** Zero watermarks, zero mandatory login, free dyslexia fonts, and a transparent pause/resume sync between CameraX video and prompter scroll (`README.md` `10 Dec 2026`).
+- **Solves top creator complaints:** Zero watermarks, zero mandatory login, free dyslexia fonts, and a transparent pause/resume sync between CameraX video and prompter scroll (`README.md`).
 - **Strong built-in audio/edit edge:** Live `AudioLevelMeter` (phone/wired/BT mic check before recording 10-minute takes), PCM RMS auto-silence trimming, captions, audio boost, thermal/storage notices, and isolated `:crash` process recovery.
-- **Play-compliant Pro blueprint ready for V2 (`pro.md`):** `$29.99/yr` (7-day trial, Save 64%), `$6.99/mo`, `$59.99` Lifetime—with California AB 2863 & Google Play subscription compliance built in—while **V1 ships 100% free** per owner decision (`2026-12-09`).
+- **Play-compliant Pro blueprint ready for V2 (`pro.md`):** `$29.99/yr` (7-day trial, Save 64%), `$6.99/mo`, `$59.99` Lifetime—with California AB 2863 & Google Play subscription compliance built in—while **V1 ships 100% free** per owner decision.
 
 ### Cons
 - **Commodity pressure from free social tools:** CapCut and Instagram Reels/Edits include basic prompters for free.
@@ -42,6 +42,6 @@
 
 **Short Answer: Fix P0 Play blockers and P1 mirror/OOM bugs first, launch cleanly, and put ZERO paid-marketing money in until 90-day retention and Voice-Follow Scroll validation.**
 
-1. **Pre-Release Verification (`PRODUCTION_AND_MARKET_UPGRADE_AUDIT.md`):** Confirm `READ_MEDIA_VIDEO` & unused `POST_NOTIFICATIONS` are stripped, `backup_rules.xml` excludes device-specific prefs/broken take URIs, `CompositingStrategy.Offscreen` won't crash on 10k+ word scripts, and Manifest/Data Safety matches active Firebase/AdMob/Billing config (`README.md` `10 Dec 2026`).
+1. **Pre-Release Verification (`PRODUCTION_AND_MARKET_UPGRADE_AUDIT.md`):** Confirm `READ_MEDIA_VIDEO` & unused `POST_NOTIFICATIONS` are stripped, `backup_rules.xml` excludes device-specific prefs/broken take URIs, `CompositingStrategy.Offscreen` won't crash on 10k+ word scripts, and Manifest/Data Safety matches active Firebase/AdMob/Billing config (`README.md`).
 2. **Pull 90-Day Baseline:** Track DAU/MAU, D1/D7/D30 retention, takes-per-user, crash-free/ANR rate, and top countries.
 3. **High-ROI V2 Additions:** Build **on-device offline Voice-Follow Scroll**, **8–10 language localization (incl. Hindi)**, and re-enable the `pro.md` Lifetime/Yearly/Monthly paywall once retention justifies it.

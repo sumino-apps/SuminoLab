@@ -3,8 +3,8 @@
 ## Primary Product Sources
 
 - **S1 — `D:\GPS-Run-Tracker` Docs:**
-  - `docs/IMPLEMENTATION_PLAN.md` (Dec 2026) — Current build state (P0–P15 phase roadmap, `:core:designsystem` complete, P2–P15 pending).
-  - `design/docs/RESEARCH.md` (Dec 2026) — Competitor table (*Map My Run*, *Strava*, *Runkeeper*, *Nike Run Club*, small privacy trackers) and 1★–3★ complaint percentages.
+  - `docs/IMPLEMENTATION_PLAN.md` — Current build state (P0–P15 phase roadmap, `:core:designsystem` complete, P2–P15 pending).
+  - `design/docs/RESEARCH.md` — Competitor table (*Map My Run*, *Strava*, *Runkeeper*, *Nike Run Club*, small privacy trackers) and 1★–3★ complaint percentages.
   - `design/docs/DATA_POLICY.md` — Health Apps Policy, Maps SDK Data Safety items, Health Connect write-only scope, privacy zones.
   - `design/docs/GAP_AUDIT.md` — Detailed screen-by-screen UI gap audit.
 

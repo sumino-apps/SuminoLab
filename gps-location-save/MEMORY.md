@@ -5,7 +5,7 @@
 - Developer: Sumino Apps.
 - Package ID: `com.sumino.gpscoordinates.savecurrentlocation.gpssave`.
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.sumino.gpscoordinates.savecurrentlocation.gpssave).
-- Evidence: Public Google Play listing and project Markdown from `D:\Coordinate-Saver` (`README.md`, `docs/DEEP_MARKET_AND_PROJECT_RESEARCH.md`, `docs/PRODUCT_UX_GAP_BLUEPRINT.md`, `playstore-assests/store listing 18 sep 2026.md`); implementation status is documented, not independently code- or device-verified in this workspace.
+- Evidence: Public Google Play listing and project Markdown from `D:\Coordinate-Saver` (`README.md`, `docs/DEEP_MARKET_AND_PROJECT_RESEARCH.md`, `docs/PRODUCT_UX_GAP_BLUEPRINT.md`, `playstore-assests/` listing Markdown); implementation status is documented, not independently code- or device-verified in this workspace.
 
 ## Initial Concept
 

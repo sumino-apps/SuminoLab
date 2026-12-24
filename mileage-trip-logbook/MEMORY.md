@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitors Analyzed: **MileIQ**, **Everlance**, and **Driversnote**.
-- Evidence: Pre-build Play Store competitor, Android background-location Play Policy, OEM battery-killer risk, and Tier-1 vs. Tier-3 unit economics research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, Android background-location Play Policy, OEM battery-killer risk, and Tier-1 vs. Tier-3 unit economics research.
 
 ## Initial Concept
 

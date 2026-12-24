@@ -7,7 +7,7 @@ This baseline reconciles Markdown documents from `D:\GPSLandAreaMeasure` (`READM
 | Subsystem | Documentary evidence | Research treatment |
 | --- | --- | --- |
 | **Hybrid Geodesy Engine & 4 Modes** | `MARKET_RESEARCH_AND_GAPS.md` §2.3 | `AREA` (pin, crosshair, 0.5m D-Pad nudge, DD/DMS, exact edge lock), `GPS_WALK`, `DISTANCE`, `CIRCLE` (72-vertex GIS expansion); planar `<150m` + spherical excess `≥150m` |
-| **GPS Walk Foreground Service** | `LOCATION_PERMISSION_AUDIT_AND_ROADMAP.md`, `README.md` (`15 Dec 2026`) | `WalkTrackingService` (`FOREGROUND_SERVICE_TYPE_LOCATION`), `ServiceCompat.startForeground`, `1–5m` displacement & `10–25m` accuracy filters, 15m auto-pause, `GpsWalkDisclosureDialog`, Precise-location enforcement |
+| **GPS Walk Foreground Service** | `LOCATION_PERMISSION_AUDIT_AND_ROADMAP.md`, `README.md` | `WalkTrackingService` (`FOREGROUND_SERVICE_TYPE_LOCATION`), `ServiceCompat.startForeground`, `1–5m` displacement & `10–25m` accuracy filters, 15m auto-pause, `GpsWalkDisclosureDialog`, Precise-location enforcement |
 | **Parcel Subdivision & Valuation** | `MARKET_RESEARCH_AND_GAPS.md`, `README.md` | Sutherland-Hodgman 2–8 equal/custom shares, 23 area + 17 distance units, 9 state Bigha presets, 9 currencies + stamp duty (Lakhs/Crores) |
 | **Surveyor Tools, GIS & PDF** | `MARKET_RESEARCH_AND_GAPS.md`, `README.md` | Compass + 2D spirit level, 40-unit + Bigha converter, GNSS skyplot & NMEA console, KML 2.2 / GeoJSON import & export, vector PDF certificates, SAF JSON backup |
 | **UI, Localization & Ads** | `README.md`, `PROJECT_AUDIT_REPORT.md` | Clean Architecture + Retained Master Stage (`TextureView` map), 11 locales (incl. Arabic RTL), AdMob Next-Gen (`1.5.0`) + UMP consent + Firebase Remote Config |

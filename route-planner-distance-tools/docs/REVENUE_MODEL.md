@@ -1,6 +1,6 @@
 # Revenue Model and Unit Economics
 
-This is a **Google Maps Platform API unit-economics model** based on verified 2025–2026 per-SKU pricing [S3].
+This is a **Google Maps Platform API unit-economics model** based on verified current per-SKU pricing [S3].
 
 ## Google Maps Platform Cost Reality (Per-SKU Free Caps)
 

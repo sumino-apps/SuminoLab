@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitors Analyzed: **Car Scanner ELM OBD2** and **Torque Pro**.
-- Evidence: Pre-build Play Store competitor, hardware/ELM327 clone ecosystem, Android Bluetooth permission, and monetization research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, hardware/ELM327 clone ecosystem, Android Bluetooth permission, and monetization research.
 
 ## Initial Concept
 

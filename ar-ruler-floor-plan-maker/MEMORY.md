@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitors Analyzed: **AR Ruler App** and **magicplan**.
-- Evidence: Pre-build Play Store competitor, ARCore hardware constraint, monetization, and review research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, ARCore hardware constraint, monetization, and review research.
 
 ## Initial Concept
 

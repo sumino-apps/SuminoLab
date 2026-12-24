@@ -1,6 +1,6 @@
 # Revenue Model and Unit Economics
 
-Unit-economics model based on verified 2025–2026 cloud upscaler API pricing [S3] vs. on-device inference.
+Unit-economics model based on verified current cloud upscaler API pricing [S3] vs. on-device inference.
 
 ## Cloud vs. On-Device Cost Math
 

@@ -4,7 +4,7 @@ Product: Sumino Apps, `com.sumino.dualcamera.frontbackcamera.videorecorder`.
 
 ## Recommendation
 
-Continue **Dual Camera: Split & Reaction** as a standalone, 100% free creator workstation (per owner decision `2026-12-16`, Ads/Billing deferred and zero Location/GPS features). Lead Play Store positioning with **Dual Live + 2-Step Fallback**, **Reaction Video Maker**, **Simultaneous 9:16 + 16:9 Dual-Format**, and **Built-in Teleprompter**—while keeping hardware capabilities crystal clear to avoid sequential-mode disappointment.
+Continue **Dual Camera: Split & Reaction** as a standalone, 100% free creator workstation (per owner decision, Ads/Billing deferred and zero Location/GPS features). Lead Play Store positioning with **Dual Live + 2-Step Fallback**, **Reaction Video Maker**, **Simultaneous 9:16 + 16:9 Dual-Format**, and **Built-in Teleprompter**—while keeping hardware capabilities crystal clear to avoid sequential-mode disappointment.
 
 ## Research Pack
 
@@ -36,7 +36,7 @@ Continue **Dual Camera: Split & Reaction** as a standalone, 100% free creator wo
 ### 3. What Happens If You Target Tier-3 Countries?
 - **Pros:** Strong organic installs for reaction videos, dual vlogs, and Reels/Shorts creation.
 - **Cons / Reality Check:** Many Tier-3 devices lack concurrent camera HAL support and fall back to 2-step sequential capture—triggering 1-star reviews if users feel misled—plus 2–4GB RAM devices are far more prone to 48MP+ `OutOfMemoryError` and codec encoder caps (both now hardened in `RUNTIME_CRASH_AUDIT.md`).
-- **Practical Strategy:** Communicate **Dual Live (supported phones) + 2-Step Capture (all phones)** honestly in store screenshots (`store listing 1 Dec 2026.md`), highlight **Reaction Mode** and **2-Format (9:16 + 16:9)** which work on *every* phone regardless of concurrent hardware, and evaluate Tier-1 Pro features only after 90-day retention data.
+- **Practical Strategy:** Communicate **Dual Live (supported phones) + 2-Step Capture (all phones)** honestly in store screenshots (`store-listing/` listing Markdown), highlight **Reaction Mode** and **2-Format (9:16 + 16:9)** which work on *every* phone regardless of concurrent hardware, and evaluate Tier-1 Pro features only after 90-day retention data.
 
 ## Go / No-Go Scorecard
 
@@ -46,5 +46,5 @@ Continue **Dual Camera: Split & Reaction** as a standalone, 100% free creator wo
 | Platform risk | Zero third-party social/API dependency; pure CameraX + GL + Media3 | High independence |
 | Feasibility | Phases A–F + P0–P2 crash audit fixes completed | Run real-device R8 verification |
 | Policy exposure | `CAMERA`, `RECORD_AUDIO`, optional `POST_NOTIFICATIONS`, Data Safety | Verify Firebase consent & Play listing |
-| Monetization | Intentionally 100% free (Ads/Billing deferred by owner `2026-12-16`) | Revisit after 90-day retention proof |
+| Monetization | Intentionally 100% free (Ads/Billing deferred by owner) | Revisit after 90-day retention proof |
 | Standalone fit | Distinct creator workstation (`Reaction` + `Dual-Format` + `Teleprompter`) | Strong Conditional GO |

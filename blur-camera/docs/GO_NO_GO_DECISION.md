@@ -9,7 +9,7 @@
 **Verdict: Conditional GO (Distinct Android Product Wedge) — NO-GO on paid marketing; clear 16KB native library alignment, ML Kit Data Safety disclosure, and R8/device testing first.**
 
 - **Why GO:** Market research in `D:\Blur-Camera\MARKET_RESEARCH.md` found **no polished Android live-blur camera**—competing Android apps are mostly post-capture editors with watermarks, `540p/720p` caps, or dated UIs (*PutMask* `~500K+`, *ObscuraCam* unmaintained), and neither Samsung Gallery nor Google Photos ships an automatic "blur all faces" camera. Live masking + private cache (never leaking unmasked originals to gallery auto-backup) + EXIF/GPS stripping is a crisp, real-world wedge.
-- **Why Conditional:** Niche consumer search frequency (event-driven rather than daily), `0.3–0.5s` live preview lag trade-off, missing license-plate/batch features, and **mandatory Play Console items** (MediaPipe `tasks-vision` + ML Kit **16KB page alignment** before Feb 1, 2027, plus declaring ML Kit `datatransport` `INTERNET` usage logs in Data Safety).
+- **Why Conditional:** Niche consumer search frequency (event-driven rather than daily), `0.3–0.5s` live preview lag trade-off, missing license-plate/batch features, and **mandatory Play Console items** (MediaPipe `tasks-vision` + ML Kit **16KB page alignment** before Play Store enforcement, plus declaring ML Kit `datatransport` `INTERNET` usage logs in Data Safety).
 
 ---
 

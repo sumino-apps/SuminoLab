@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitors Analyzed: **Fuelio**, **Drivvo**, and **Simply Auto**.
-- Evidence: Pre-build Play Store competitor, review-mining, monetization, and Google Play policy research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, review-mining, monetization, and Google Play policy research.
 
 ## Initial Concept
 

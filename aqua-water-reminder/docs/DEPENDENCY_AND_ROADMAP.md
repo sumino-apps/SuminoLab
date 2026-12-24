@@ -7,9 +7,9 @@ Strategic assessment based on `D:\Aqua-Water-Reminder` Markdown docs; applicatio
 | Layer | Dependency and possible failure | Business impact | Response |
 | --- | --- | --- | --- |
 | **OEM Background & Exact Alarms** | Xiaomi/Samsung/OnePlus/Vivo battery killers silencing `AlarmManager` reminders | Missed reminders → churn & 1-star reviews | `CheckRemindersScreen` (`ReminderHealthChecker`) + optional `SCHEDULE_EXACT_ALARM` w/ graceful inexact fallback |
-| **Play Health Apps & Medical Disclaimer** | Goal Estimator or future Health Connect (`READ/WRITE_HYDRATION`) falls under Health Apps Policy | Store rejection if medical claims or unused scopes appear | Keep medical disclaimer prominent (`store listing 10 Dec`); keep Goal Estimator weight ephemeral (never stored) |
+| **Play Health Apps & Medical Disclaimer** | Goal Estimator or future Health Connect (`READ/WRITE_HYDRATION`) falls under Health Apps Policy | Store rejection if medical claims or unused scopes appear | Keep medical disclaimer prominent (`store-listing/`); keep Goal Estimator weight ephemeral (never stored) |
 | **Play Listing & Telemetry Alignment** | Inactive ads/billing SDKs + consent-gated Firebase Analytics/Crashlytics vs. "no ads" copy | Play Data Safety / badge mismatch | Remove/reconcile inactive SDK declarations before release; declare consent-gated Crashlytics/Analytics accurately |
-| **Glance Widget & Room v2** | Widget refresh races & schema upgrades | Stale widgets or wiped user history | Resolved (`18 Dec 2026` WorkManager fix + `MIGRATION_1_2` + `exportSchema = true`) |
+| **Glance Widget & Room v2** | Widget refresh races & schema upgrades | Stale widgets or wiped user history | Resolved (WorkManager fix + `MIGRATION_1_2` + `exportSchema = true`) |
 
 ## 30 / 60 / 90-Day Validation Plan
 

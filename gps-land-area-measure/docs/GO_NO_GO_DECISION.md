@@ -17,7 +17,7 @@
 
 ### Pros
 - **Deep cadastral moat without paywalls:** Parcel Subdivision, 0.5m Surveyor Nudge D-Pad, exact edge-distance locking, 9 state Bigha presets, Land Valuation, GNSS skyplot/NMEA, and KML/GeoJSON/PDF export are already built cleanly in Material 3 Compose.
-- **Play-compliant code hardening completed (`15 Dec 2026`):** `WalkTrackingService` (`FOREGROUND_SERVICE_TYPE_LOCATION`), `ServiceCompat.startForeground`, `GpsWalkDisclosureDialog` before runtime prompts, Precise-location enforcement for Walk mode, and no `ACCESS_BACKGROUND_LOCATION`.
+- **Play-compliant code hardening completed:** `WalkTrackingService` (`FOREGROUND_SERVICE_TYPE_LOCATION`), `ServiceCompat.startForeground`, `GpsWalkDisclosureDialog` before runtime prompts, Precise-location enforcement for Walk mode, and no `ACCESS_BACKGROUND_LOCATION`.
 - **11-language localization + Retained Master Stage:** Eliminates `MapView` flicker on back navigation and supports English, Hindi, Spanish, Portuguese, German, French, Russian, Japanese, Arabic (RTL), and Indonesian.
 
 ### Cons

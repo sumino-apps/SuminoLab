@@ -46,5 +46,5 @@ Launch and grow **ScriptTake: Video Teleprompter** as a standalone, camera-first
 | Platform risk | Zero third-party social/API dependency; pure CameraX + Media3 + Room | High independence |
 | Feasibility | Rich v1 built (`D:\ScriptTake`), P0/P1 audit items clearly mapped | Clear audit checklist first |
 | Policy exposure | P0 `READ_MEDIA_VIDEO` (`PhotoAndVideoPolicy`) & unused `POST_NOTIFICATIONS` must be verified removed | Fix Manifest before Play upload |
-| Monetization | V1 free (`2026-12-09`); V2 `$29.99/yr` / `$59.99` Lifetime spec compliant (`pro.md`) | Validate retention before gating |
+| Monetization | V1 free (owner decision); V2 `$29.99/yr` / `$59.99` Lifetime spec compliant (`pro.md`) | Validate retention before gating |
 | Standalone fit | Strong creator workflow utility | Conditional GO |

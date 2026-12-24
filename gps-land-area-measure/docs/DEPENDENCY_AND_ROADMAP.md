@@ -6,9 +6,9 @@ Strategic assessment based on `D:\GPSLandAreaMeasure` Markdown docs; application
 
 | Layer | Dependency and possible failure | Business impact | Response |
 | --- | --- | --- | --- |
-| **Location & FGS (`WalkTrackingService`)** | `ACCESS_FINE_LOCATION` + `FOREGROUND_SERVICE_LOCATION` mandatory Play Console enforcement (Jan 27, 2027) | Store warning/rejection if Console forms & demo video aren't submitted | Code items `6/6` done (`15 Dec 2026`); submit `3/3` Play Console forms + demo video |
+| **Location & FGS (`WalkTrackingService`)** | `ACCESS_FINE_LOCATION` + `FOREGROUND_SERVICE_LOCATION` mandatory Play Console enforcement | Store warning/rejection if Console forms & demo video aren't submitted | Code items `6/6` done; submit `3/3` Play Console forms + demo video |
 | **Billing Manifest Hygiene** | `com.android.vending.BILLING` declared without active IAP products | Play review confusion & missed ad-free revenue | Wire `BillingClient` Ad-Free IAP or remove `BILLING` until ready |
-| **Google Maps & Geocoding** | Cache-only offline maps; `GeocodeRepositoryImpl` sends coords to `maps.googleapis.com` online | Blank rural map tiles; Data Safety mismatch if copy claims "100% offline" | Privacy copy aligned (`15 Dec 2026`); build guided pre-cache/MBTiles flow in P1 |
+| **Google Maps & Geocoding** | Cache-only offline maps; `GeocodeRepositoryImpl` sends coords to `maps.googleapis.com` online | Blank rural map tiles; Data Safety mismatch if copy claims "100% offline" | Privacy copy aligned; build guided pre-cache/MBTiles flow in P1 |
 
 ## Prioritized Roadmap (`MARKET_RESEARCH_AND_GAPS.md`)
 

@@ -7,7 +7,7 @@ Strategic assessment based on `D:\Gps-Photo-Timestamp-Sumino` Markdown docs; app
 | Layer | Dependency and possible failure | Business impact | Response |
 | --- | --- | --- | --- |
 | **Store Copy & Data Safety (`privacy-copy-constraints.md`)** | Store listing claims *"Works offline without internet"* while `GeocoderApi`, Firebase, AdMob/Unity/Meta, and `AD_ID` are active | **Play Store Data Safety rejection** | Remove offline-only/no-data-shared claims; declare Maps/Geocoder, Firebase, and Ad mediation SDKs accurately |
-| **Location Permissions & Geocoding** | `ACCESS_FINE_LOCATION` + Approximate fallback (`15 Dec 2026`), indoor GPS lag | Mandatory Play Console `ACCESS_FINE_LOCATION` justification (Jan 27, 2027); 1-star drift reviews | Submit Play Console Location declaration; keep `GeocoderMode` fallback clear |
+| **Location Permissions & Geocoding** | `ACCESS_FINE_LOCATION` + Approximate fallback, indoor GPS lag | Mandatory Play Console `ACCESS_FINE_LOCATION` justification; 1-star drift reviews | Submit Play Console Location declaration; keep `GeocoderMode` fallback clear |
 | **100Hz+ Sensors & Bitmap Memory** | Unthrottled Gyro/Accel/Magnetometer streams + full-res bitmaps | UI jank, battery drain, or OOMs on budget phones | Verify `StateFlow.sample(16.ms)` throttling, Coil hardware bitmaps, and `MyApplication` IO offloading (`PERFORMANCE_OPTIMIZATION_ROADMAP.md`) |
 
 ## 30 / 60 / 90-Day Validation Plan

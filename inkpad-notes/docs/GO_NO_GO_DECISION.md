@@ -8,7 +8,7 @@
 
 **Verdict: Strong Conditional GO (Clear Market Gap on Non-Samsung Android Tablets) — Validate ink latency on 2–3 non-Samsung tablets first; do NOT spend on paid marketing until V1 retention and tablet performance pass.**
 
-- **Why GO:** There is a genuine, underserved gap for a **native, no-cap, Material 3 handwriting + PDF annotation app** on non-Samsung Android tablets. *Samsung Notes* is locked to Galaxy devices, *Goodnotes* for Android draws heavy lag/web-wrapper complaints (`~3.7★`), *Notability* (launched Android Aug 2026) caps free users at 5 notes behind `$11.99–$79.99/yr` subscriptions, and *Squid* (`10M+`) has a dated UI and paywalls PDF import.
+- **Why GO:** There is a genuine, underserved gap for a **native, no-cap, Material 3 handwriting + PDF annotation app** on non-Samsung Android tablets. *Samsung Notes* is locked to Galaxy devices, *Goodnotes* for Android draws heavy lag/web-wrapper complaints (`~3.7★`), *Notability* (launched on Android) caps free users at 5 notes behind `$11.99–$79.99/yr` subscriptions, and *Squid* (`10M+`) has a dated UI and paywalls PDF import.
 - **Why Conditional:** V1 ships 100% free with zero ads/paywalls (`$0` direct revenue initially), and stylus/ink latency + palm rejection on fragmented non-Samsung Android tablets (USI, MPP, budget tabs) is a hard engineering bar.
 
 ---
@@ -34,7 +34,7 @@
 | --- | --- | --- | --- |
 | **Samsung Notes** | `4.8★` | Free, no IAP | Galaxy-exclusive (cannot run on Pixel/Lenovo/OnePlus/Xiaomi tablets) |
 | **Goodnotes** | `~3.7★` | Free 3 notebooks + `~$9.99/yr` | Web-wrapper (PWA), S Pen/stylus lag, micro-stutter, weak offline, palm-rejection glitches |
-| **Notability** (Android Aug 2026) | `4.2–4.5★` | Free 5 notes, `$11.99–$79.99/yr` | Android 12L+ only, "demo" 5-note cap, manual sync refresh, poor phone UX |
+| **Notability** (Android) | `4.2–4.5★` | Free 5 notes, `$11.99–$79.99/yr` | Android 12L+ only, "demo" 5-note cap, manual sync refresh, poor phone UX |
 | **Squid** | `10M+`, `~4.1★` | Free core + `~$9.99/yr` | Dated UI, paywalled PDF import, Dropbox sync overwrites, slow large-PDF redraw |
 | **Kilonotes / Noteshelf 3** | `10M+` (`4.2–4.4★`) | Freemium / VIP / `$9.99–$12.99` | Paywall creep ("VIP disappeared"), cramped phone UI, cross-device sync complaints |
 | **Nebo (MyScript)** | `~4.7★` | One-time IAP | Flat notebook list, few templates, basic PDF support |

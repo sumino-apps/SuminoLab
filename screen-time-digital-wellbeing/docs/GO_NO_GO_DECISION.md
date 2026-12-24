@@ -17,4 +17,4 @@
 - **What Is Useless Bloat:** Just re-displaying Android's built-in screen-time pie chart (users already have Digital Wellbeing in Settings), fake "dopamine detox points", and intrusive banner/interstitial ads inside a focus app.
 
 ## 4. Investment Decision
-**Prototype the AccessibilityService + UsageStats foreground detector and Play Store prominent disclosure first.** Do NOT invest in full UI until you confirm the Accessibility API justification meets Google Play's exact 2026 rules.
+**Prototype the AccessibilityService + UsageStats foreground detector and Play Store prominent disclosure first.** Do NOT invest in full UI until you confirm the Accessibility API justification meets Google Play's current rules.

@@ -4,8 +4,8 @@ Actual live revenue, conversion, and retention for `com.sumino.scripttake.video.
 
 ## Current V1 Posture vs. V2 Monetization Blueprint (`pro.md`)
 
-- **V1 Owner Decision (`2026-12-09`):** V1 ships **100% free** with zero watermarks, zero script caps, and zero paywalls while validating core quality and retention. *(Note: `README.md` `10 Dec 2026` records `billing-ktx:9.2.1` and `ads-mobile-sdk:1.7.0` wired in Gradle/manifest—verify inactive/gated posture before release so Play Console declarations match.)*
-- **V2 Planned Pricing (`pro.md`, US / Tier-1 base, AB 2863 & Play 2026 compliant):**
+- **V1 Owner Decision:** V1 ships **100% free** with zero watermarks, zero script caps, and zero paywalls while validating core quality and retention. *(Note: `README.md` records `billing-ktx:9.2.1` and `ads-mobile-sdk:1.7.0` wired in Gradle/manifest—verify inactive/gated posture before release so Play Console declarations match.)*
+- **V2 Planned Pricing (`pro.md`, US / Tier-1 base, AB 2863 & Play-compliant):**
   - **Yearly:** `$29.99 / year` (7-day free trial, default selected, computed "Save 64%" badge)
   - **Monthly:** `$6.99 / month`
   - **Lifetime:** `$59.99` one-time (`2×` yearly, addressing subscription fatigue)

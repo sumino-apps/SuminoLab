@@ -8,7 +8,7 @@
 ## 2. Competitor Gaps (*HappyCo*, *zInspector*, *InspectCheck*)
 - **Overkill Enterprise Lock-In (*HappyCo*):** Geared toward massive multi-family operators integrated with Yardi/RealPage—inaccessible for solo landlords and small agencies.
 - **Steep Per-Seat SaaS Pricing (*InspectCheck* `$49.99–$69.99+/mo`, *zInspector* `~$22/user/mo`):** Overpriced for someone doing 2–10 inspections per month.
-- **Missing "Clone Previous Inspection for Side-by-Side Compare":** Most generic checklist/form apps cannot pull Room #2 ("Kitchen Sink") from the 2025 Move-In report and place its photo **directly beside** the 2026 Move-Out photo inside the same PDF row! That single feature sells Pro upgrades effortlessly.
+- **Missing "Clone Previous Inspection for Side-by-Side Compare":** Most generic checklist/form apps cannot pull Room #2 ("Kitchen Sink") from the prior Move-In report and place its photo **directly beside** the subsequent Move-Out photo inside the same PDF row! That single feature sells Pro upgrades effortlessly.
 
 ## 3. Ground Reality Check
 - **Do not chase vanity download millions:** 5,000 active paying landlords/inspectors at `$15/mo` (`$75,000 MRR`) beats 500,000 free Tier-3 ad users.

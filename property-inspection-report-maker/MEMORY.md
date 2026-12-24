@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitors Analyzed: **HappyCo**, **zInspector**, and **InspectCheck**.
-- Evidence: Pre-build Play Store competitor, pricing gap, offline inspection workflow, and B2B unit economics research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, pricing gap, offline inspection workflow, and B2B unit economics research.
 
 ## Initial Concept
 

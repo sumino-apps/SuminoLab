@@ -1,6 +1,6 @@
 # Revenue Model and Unit Economics
 
-This is a **cloud-inference unit-economics model** based on verified 2025–2026 GPU API pricing [S3].
+This is a **cloud-inference unit-economics model** based on verified current GPU API pricing [S3].
 
 ## The Cloud Cost Trap
 

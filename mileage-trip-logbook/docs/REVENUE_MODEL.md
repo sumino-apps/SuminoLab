@@ -11,4 +11,4 @@
   - IRS / HMRC / CRA / ATO audit-ready PDF & Excel/CSV tax logbooks.
   - Multiple vehicles, saved named locations, automated rules (e.g., M–F 9–5 auto-business).
   - Annual tax deduction estimate dashboard.
-- **Optional One-Time "Tax Season Export Pass" (`$19.99`):** Captures drivers in April/January who logged all year and only want to export their audit PDF once.
+- **Optional One-Time "Tax Season Export Pass" (`$19.99`):** Captures drivers during tax-filing season who logged all year and only want to export their audit PDF once.

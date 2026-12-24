@@ -2,9 +2,9 @@
 
 Actual revenue, conversion, retention, and costs for `com.sumino.aqua.water.reminder` have not been supplied.
 
-## Documented Current Posture (`PROJECT_OVERVIEW.md` A1 & `store listing 10 Dec 2026.md`)
+## Documented Current Posture (`PROJECT_OVERVIEW.md` A1 & `store-listing/` listing Markdown)
 
-- **Currently 100% Free & Ad-Free:** Ads and billing SDKs are declared in the project for future use, **but are inactive** (`AD_ID` removed via `tools:node="remove"`), and `store listing 10 Dec 2026.md` explicitly markets *"without ads, sign-ups, or cluttered screens"*.
+- **Currently 100% Free & Ad-Free:** Ads and billing SDKs are declared in the project for future use, **but are inactive** (`AD_ID` removed via `tools:node="remove"`), and `store-listing/` listing Markdown explicitly markets *"without ads, sign-ups, or cluttered screens"*.
 - **Important Pre-Release Action:** Align the Play Store Console ("Contains ads" / IAP flags) with the actual release binary—remove inactive ad/billing SDK declarations if shipping ad-free so no misleading metadata or Play Policy mismatch occurs.
 
 ## Assessment of Future Monetization Options (If Enabled Later)

@@ -19,7 +19,7 @@
 - **Zero upstream platform risk:** 100% on-device (`ExifInterface`, `BitmapFactory`, Photo Picker `PickMultipleVisualMedia`, Room, DataStore); zero cloud transmission.
 - **Deep algorithmic & privacy moat:** 4–5 step Binary Search exact-KB target engine, power-of-2 `inSampleSize` OOM protection, and rare **C2PA Content Credentials** + EXIF/GPS/XMP/IPTC stripping.
 - **Multi-use retention hooks:** Combines KB Compressor + Resizer + HEIC/WebP/PDF Converter + ID/Passport Photo Maker + Watermark + Privacy Blur in one fast Material 3 app.
-- **Google Play 2026-compliant monetization blueprint (`subscription.md`):** Keeps core compression, resizing, and metadata cleaning 100% free while gating power features (100+ batch, logo watermark, exact byte budget, zero ads) with `$1.99/mo`, `$9.99/yr`, `$19.99` Lifetime and transparent 2-tap cancellation + UPI/pending states.
+- **Google Play-compliant monetization blueprint (`subscription.md`):** Keeps core compression, resizing, and metadata cleaning 100% free while gating power features (100+ batch, logo watermark, exact byte budget, zero ads) with `$1.99/mo`, `$9.99/yr`, `$19.99` Lifetime and transparent 2-tap cancellation + UPI/pending states.
 
 ### Cons
 - **Crowded ASO competition:** Competing against `10M+`–`25M+` established apps (*Photo & Picture Resizer*, *LitPhoto*, *Compress Image*).

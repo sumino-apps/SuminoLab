@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitors Analyzed: **Fing**, **Ubiquiti WiFiman**, and **WiFi Analyzer (VREM)**.
-- Evidence: Pre-build Play Store competitor, Android 9–15 OS API restriction audit, and monetization viability research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, Android 9–15 OS API restriction audit, and monetization viability research.
 
 ## Initial Concept
 

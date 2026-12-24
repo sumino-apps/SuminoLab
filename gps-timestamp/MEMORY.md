@@ -5,7 +5,7 @@
 - Developer: Sumino Apps.
 - Package ID: `com.sumino.phototimestamp.gpsmapcamera.gpscameraphoto`.
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.sumino.phototimestamp.gpsmapcamera.gpscameraphoto).
-- Evidence: Public Google Play listing and project Markdown from `D:\Gps-Photo-Timestamp-Sumino` (`README.md`, `CHANGELOG.md`, `PERFORMANCE_OPTIMIZATION_ROADMAP.md`, `.agents/claude_memory/privacy-copy-constraints.md`, `store-listing/store listing - 24 Mar 2026.md`); implementation status is documented, not independently code- or device-verified in this workspace.
+- Evidence: Public Google Play listing and project Markdown from `D:\Gps-Photo-Timestamp-Sumino` (`README.md`, `CHANGELOG.md`, `PERFORMANCE_OPTIMIZATION_ROADMAP.md`, `.agents/claude_memory/privacy-copy-constraints.md`, `store-listing/` listing Markdown); implementation status is documented, not independently code- or device-verified in this workspace.
 
 ## Initial Concept
 

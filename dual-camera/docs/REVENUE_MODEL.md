@@ -2,7 +2,7 @@
 
 Actual live revenue, conversion, and retention for `com.sumino.dualcamera.frontbackcamera.videorecorder` have not been supplied.
 
-## Owner Decision (`2026-12-16` in `D:\Dual-Camera\docs\MARKET_RESEARCH_AND_GAPS.md`)
+## Owner Decision (`D:\Dual-Camera\docs\MARKET_RESEARCH_AND_GAPS.md`)
 
 - **100% Free Core Product:** All current features (including Phases A–F) are **100% free** while polishing the core product and building organic ratings.
 - **Ads & Billing Deferred:** `ads-mobile-sdk` and `play-billing-ktx` are intentionally deferred to a future phase; do not propose or alter ad/billing placements unless explicitly requested.

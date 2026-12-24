@@ -9,7 +9,7 @@ Strategic assessment based on `D:\Image-Tools` Markdown docs; application source
 | **48MP–200MP Bitmap Memory** | Batching dozens of high-res photos causing OOMs on 3GB–4GB RAM devices | Batch crashes = 1-star reviews | `inJustDecodeBounds` + `inSampleSize` + `Dispatchers.Default`/`IO` already designed; run low-RAM device stress tests |
 | **Target KB Convergence** | Very small budgets (`20 KB`) on huge dimensions can't converge by quality alone | Upload failure on exam/visa portals | Adaptive dimension scaling fallback (`store-listing.md` disclaimer) |
 | **Android Photo Picker & MediaStore** | System Photo Picker (`PickMultipleVisualMedia`) + Android ≤9 `WRITE_EXTERNAL_STORAGE` | Missing saved files or Play media-permission rejection | Keep Photo Picker (no `READ_MEDIA_IMAGES`); verify gallery save paths |
-| **Play Billing & AdMob Policy** | Play 2026 subscription cancellation/pending rules & interstitial pacing | Policy warning or billing disputes | Follow `subscription.md` states `08A–17E` and verify Data Safety |
+| **Play Billing & AdMob Policy** | current Play subscription cancellation/pending rules & interstitial pacing | Policy warning or billing disputes | Follow `subscription.md` states `08A–17E` and verify Data Safety |
 
 ## 30 / 60 / 90-Day Validation Plan
 

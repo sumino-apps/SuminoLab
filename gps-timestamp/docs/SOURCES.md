@@ -3,10 +3,10 @@
 ## Primary Product Sources
 
 - **S1 — `D:\Gps-Photo-Timestamp-Sumino` Docs (`:app-compose` `v2.10.04.02+`):**
-  - `README.md` & `CHANGELOG.md` (`15 Dec 2026` back to `08 Sep 2026`) — Feature baseline (Field Survey PDF Reports, `PhotoStampingWorker`, Photos-on-Map, Sensors Status Hub, More Tools, 9 languages, Approximate/Precise location, Yandex removal).
+  - `README.md` & `CHANGELOG.md` (latest release notes) — Feature baseline (Field Survey PDF Reports, `PhotoStampingWorker`, Photos-on-Map, Sensors Status Hub, More Tools, 9 languages, Approximate/Precise location, Yandex removal).
   - `PERFORMANCE_OPTIMIZATION_ROADMAP.md` — Cold-start, `16ms` sensor throttling, Coil hardware bitmap, Room indexing targets.
   - `.agents/claude_memory/privacy-copy-constraints.md` — Online `GeocoderApi` fallback, Firebase, AdMob/Unity/Meta mediation, and `AD_ID` disclosure rules.
-  - `store-listing/store listing - 24 Mar 2026.md` — Store listing copy (flagging the offline claim conflict).
+  - `store-listing/` listing Markdown — Store listing copy (flagging the offline claim conflict).
 
 ## Category & Competitor Sources
 

@@ -2,7 +2,7 @@
 
 This baseline reconciles Markdown documents from `D:\GPS-Run-Tracker` (`docs/IMPLEMENTATION_PLAN.md`, `design/docs/RESEARCH.md`, `design/docs/DATA_POLICY.md`, `design/docs/GAP_AUDIT.md`). Application source code was **not** directly inspected in this workspace.
 
-## Current Build State (`IMPLEMENTATION_PLAN.md`, Dec 2026)
+## Current Build State (`IMPLEMENTATION_PLAN.md`)
 
 | Component | Current Status | Notes |
 | --- | --- | --- |

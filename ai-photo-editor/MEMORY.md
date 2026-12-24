@@ -3,7 +3,7 @@
 ## Identity and Source
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
-- Evidence: Pre-build market, unit-economics, and Google Play AI Policy research (`2026-12-24`).
+- Evidence: Pre-build market, unit-economics, and Google Play AI Policy research.
 
 ## Initial Concept
 

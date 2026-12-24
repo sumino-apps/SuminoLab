@@ -6,7 +6,7 @@ Pre-build feasibility and policy gate analysis.
 
 | Layer | Dependency / Risk | Impact | Mitigation |
 | --- | --- | --- | --- |
-| **On-Device `.tflite` / NCNN Engine** | Tiled bitmap stitching OOMs, slow CPU fallback, APK bloat (`15–40 MB`), **16KB native `.so` alignment** | Crashes on budget phones or Play Store rejection (Feb 2027 hard stop) | Run 1-week LiteRT/NCNN tile spike on 3GB RAM device + APK Analyzer 16KB check |
+| **On-Device `.tflite` / NCNN Engine** | Tiled bitmap stitching OOMs, slow CPU fallback, APK bloat (`15–40 MB`), **16KB native `.so` alignment** | Crashes on budget phones or Play Store rejection (mandatory Play Store deadline) | Run 1-week LiteRT/NCNN tile spike on 3GB RAM device + APK Analyzer 16KB check |
 | **Cloud GPU API (`Replicate` / `Fal.ai`)** | `$0.005–$0.01/img` cost, cold-start latency, reinstall credit farming | Cash burn on free users | Enforce Play Integrity API + server-side credit ledger |
 | **Google Play AI Policy** [S2] | Generative face restoration requires **in-app Report/Flag button**, Data Safety photo-upload disclosure, and NCII/safety guards | Store rejection | Include report button on every cloud-restored result + clear Data Safety |
 | **Photo Picker (`PickVisualMedia`)** | `READ_MEDIA_IMAGES` rejected for utility editors | Store rejection | Use System Photo Picker exclusively |

@@ -2,7 +2,7 @@
 
 ## Workspace Purpose
 
-SuminoLab is the research and planning workspace for the owner's existing and future Android projects. Keep concepts, owner thoughts, market research, audience analysis, revenue models, competitor findings, and future plans here. All persisted documentation must be in English.
+SuminoLab is the research and planning workspace for the owner's existing and future Android projects. Keep concepts, owner thoughts, market research, audience analysis, revenue models, competitor findings, and future plans here. All persisted documentation must be in English, and **never include calendar dates, timestamps, or year stamps in any Markdown file** in this workspace.
 
 ## Projects
 

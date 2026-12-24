@@ -7,7 +7,7 @@ Strategic assessment based on `D:\Coordinate-Saver` Markdown docs; application s
 | Layer | Dependency and possible failure | Business impact | Response |
 | --- | --- | --- | --- |
 | **Foreground Route Service (`RouteRecordingService`)** | `foregroundServiceType="location"` + `ACCESS_FINE_LOCATION` | Play Store rejection if FGS declaration/demo video or disclosures mismatch | Verify Play Console FGS + Location declarations and `POST_NOTIFICATIONS` |
-| **Google Maps, Geocoding & Directions** | No downloadable offline OSM vector tiles; `DirectionsApi` & `GeocoderApi` need network | Blank off-grid map tiles; Data Safety mismatch if claiming "100% offline" | Clearly frame Compass Radar + Offline GPS + GPX/DeviceGeocoder as zero-data tools; declare Maps/Geocoding/Routes in Play listing (`store listing 18 sep 2026.md`) |
+| **Google Maps, Geocoding & Directions** | No downloadable offline OSM vector tiles; `DirectionsApi` & `GeocoderApi` need network | Blank off-grid map tiles; Data Safety mismatch if claiming "100% offline" | Clearly frame Compass Radar + Offline GPS + GPX/DeviceGeocoder as zero-data tools; declare Maps/Geocoding/Routes in Play listing (`playstore-assests/` listing Markdown) |
 | **SQLCipher + AES-GCM + `.gpsbak`** | Encrypted local storage + `UpdateAvailableActivity` placeholder | Data loss on uninstall if `.gpsbak` isn't discovered; placeholder activity leak | Surface `.gpsbak` backup clearly; remove/finish `UpdateAvailableActivity` |
 | **Unity Ads vs. Data Safety** | Unity Ads fallback SDK shares Ad ID/IP with Unity Technologies | Requires accurate "Shared with third parties" Data Safety disclosure | Ensure Play Console Data Safety matches AdMob + Unity SDKs |
 

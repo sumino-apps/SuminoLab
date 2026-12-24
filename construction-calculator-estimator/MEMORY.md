@@ -4,7 +4,7 @@
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
 - Reference Competitor Analyzed: **Joist**.
-- Evidence: Pre-build Play Store competitor, contractor job-site offline-gap analysis, monetization, and unit economics research (`2026-12-24`).
+- Evidence: Pre-build Play Store competitor, contractor job-site offline-gap analysis, monetization, and unit economics research.
 
 ## Initial Concept
 

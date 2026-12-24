@@ -8,7 +8,7 @@
 
 **Verdict: Conditional GO (Strong Privacy-First Market Wedge) — ONLY if built 100% offline/no-account/zero-ad-trackers with strict Google Play Health Apps Policy compliance.**
 
-- **Why GO:** Huge evergreen global category (*Flo* `100M+`/`570M total`, *Clue* `50M+`), and **both market leaders have massive user trust/paywall friction**: *Flo* settled a 2021 FTC case over sharing health data with Meta/Facebook and frustrates users with constant upsell pop-ups, while *Clue* pushed mandatory account creation (`$9.99/mo` / `$39.99/yr`) that angered privacy-minded users. A clean, **100% local, zero-account, PIN/Biometric-locked, zero-ad-SDK** cycle tracker fills a real gap.
+- **Why GO:** Huge evergreen global category (*Flo* `100M+`/`570M total`, *Clue* `50M+`), and **both market leaders have massive user trust/paywall friction**: *Flo* settled an FTC case over sharing health data with Meta/Facebook and frustrates users with constant upsell pop-ups, while *Clue* pushed mandatory account creation (`$9.99/mo` / `$39.99/yr`) that angered privacy-minded users. A clean, **100% local, zero-account, PIN/Biometric-locked, zero-ad-SDK** cycle tracker fills a real gap.
 - **Why Conditional:** Falls squarely under Google Play's strict **Health Apps Policy** (mandatory Health Apps Declaration, clear non-medical/non-contraception disclaimers, strict Data Safety accuracy), and keeping ads out means organic ASO + fair optional Pro IAP must carry monetization.
 
 ---
@@ -31,7 +31,7 @@
 
 | Competitor | Observed Scale & Rating | Model & Pricing | Common 1★–3★ Complaints / Opportunity |
 | --- | --- | --- | --- |
-| **Flo** | `100M+` Play (`570M+` total), `~4.7★` | Free core + aggressive Flo Premium subscription | Constant paywall pop-ups, lengthy onboarding, historical 2021 FTC health-data-sharing controversy (added Anonymous Mode later) |
+| **Flo** | `100M+` Play (`570M+` total), `~4.7★` | Free core + aggressive Flo Premium subscription | Constant paywall pop-ups, lengthy onboarding, historical FTC health-data-sharing controversy (added Anonymous Mode later) |
 | **Clue** | `50M+`, `~4.5★` | Free core + Clue Plus (`~$9.99/mo`, `$39.99/yr`) | Backlash over mandatory account sign-up compromising anonymity; expensive subscription |
 
 ---

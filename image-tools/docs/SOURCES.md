@@ -3,9 +3,9 @@
 ## Primary Product Sources
 
 - **S1 — `D:\Image-Tools` Docs:**
-  - `README.md`, `CHANGELOG.md` (`12 Dec 2026`), `PROJECT_SCOPE.md` — Architecture (`:app` + `:core:designsystem`), features, Photo Picker, Room history.
+  - `README.md`, `CHANGELOG.md`, `PROJECT_SCOPE.md` — Architecture (`:app` + `:core:designsystem`), features, Photo Picker, Room history.
   - `RESEARCH_AND_DEVELOPMENT.md` — `inSampleSize` OOM pipeline, Binary Search exact-KB algorithm, C2PA Content Credentials cleaning.
-  - `docs/subscription/subscription.md` — `$1.99/mo`, `$9.99/yr`, `$19.99` Lifetime tiers and 8 Play-2026-compliant billing states.
+  - `docs/subscription/subscription.md` — `$1.99/mo`, `$9.99/yr`, `$19.99` Lifetime tiers and 8 Play-compliant billing states.
   - `storelisting/store-listing.md` — Exact KB use cases, Passport/ID Photo Maker, Blur, Watermark, and permission disclosures.
 
 ## Category & Competitor Sources

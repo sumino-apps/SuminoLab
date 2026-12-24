@@ -5,7 +5,7 @@
 - Developer: Sumino Apps.
 - Package ID: `com.sumino.dualcamera.frontbackcamera.videorecorder`.
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.sumino.dualcamera.frontbackcamera.videorecorder).
-- Evidence: Public Google Play listing and project Markdown from `D:\Dual-Camera` (`README.md`, `PROJECT_SCOPE.md`, `docs/MARKET_RESEARCH_AND_GAPS.md`, `docs/RUNTIME_CRASH_AUDIT.md`, `store-listing/store listing 1 Dec 2026.md`); implementation status is documented, not independently code- or device-verified in this workspace.
+- Evidence: Public Google Play listing and project Markdown from `D:\Dual-Camera` (`README.md`, `PROJECT_SCOPE.md`, `docs/MARKET_RESEARCH_AND_GAPS.md`, `docs/RUNTIME_CRASH_AUDIT.md`, `store-listing/` listing Markdown); implementation status is documented, not independently code- or device-verified in this workspace.
 
 ## Initial Concept
 

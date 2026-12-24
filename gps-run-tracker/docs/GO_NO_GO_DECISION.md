@@ -1,6 +1,6 @@
 # GPS Run Tracker: Go / No-Go & Investment Decision
 
-> **Context:** `D:\GPS-Run-Tracker` is a 100% free, no-account, privacy-first Android run & workout tracker (`:app` + `:core:designsystem`, Room + DataStore, Foreground-only `RunSessionService`, Kalman GPS filtering, Audio Coach, Intervals, Training Plans, Route Builder, Gear Tracking, Run Comparison, Privacy Zones, and optional Health Connect write). Per `IMPLEMENTATION_PLAN.md` (Dec 2026), `:core:designsystem` and nav skeletons are built while domain/data/service/feature screens are planned across Phases P0–P15.
+> **Context:** `D:\GPS-Run-Tracker` is a 100% free, no-account, privacy-first Android run & workout tracker (`:app` + `:core:designsystem`, Room + DataStore, Foreground-only `RunSessionService`, Kalman GPS filtering, Audio Coach, Intervals, Training Plans, Route Builder, Gear Tracking, Run Comparison, Privacy Zones, and optional Health Connect write). Per `IMPLEMENTATION_PLAN.md`, `:core:designsystem` and nav skeletons are built while domain/data/service/feature screens are planned across Phases P0–P15.
 
 ---
 

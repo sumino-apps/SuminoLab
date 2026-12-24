@@ -9,7 +9,7 @@
 **Verdict: Conditional NO-GO as a free/ad-supported Google-API route optimizer — Conditional GO ONLY if you split `$0` on-device geodesic distance tools from strictly subscription/quota-gated Google Routes optimization (primarily for Tier-1/courier pros or capped `≤25` stop trips).**
 
 - **Why NO-GO for an uncapped free Google API app:**
-  1. **Google Maps Platform Pricing Trap (2025–2026 Per-SKU Caps):** Google replaced the flat `$200` pooled credit with per-SKU monthly free caps (`5,000` free **Routes Pro / Waypoint Optimization** calls/mo, then **`$10.00 / 1,000`**; `10,000` free **Places Autocomplete** calls/mo, then **`$2.83 / 1,000`**; **Route Matrix** billed **per element** $Origins \times Destinations$ at `$5–$10 / 1,000 elements`). A single 30-stop distance matrix = `900` elements (`$9.00` if Pro—just for ONE route!).
+  1. **Google Maps Platform Pricing Trap (Current Per-SKU Caps):** Google replaced the flat `$200` pooled credit with per-SKU monthly free caps (`5,000` free **Routes Pro / Waypoint Optimization** calls/mo, then **`$10.00 / 1,000`**; `10,000` free **Places Autocomplete** calls/mo, then **`$2.83 / 1,000`**; **Route Matrix** billed **per element** $Origins \times Destinations$ at `$5–$10 / 1,000 elements`). A single 30-stop distance matrix = `900` elements (`$9.00` if Pro—just for ONE route!).
   2. **25-Waypoint Hard Ceiling:** Google `Compute Routes` caps intermediate stops at **25 waypoints**, whereas professional courier drivers (*Circuit/Spoke* `10M+`) routinely optimize **50–150+ stops** per shift.
   3. **Tier-3 Ad Math Fails on API Calls:** Tier-3 ad eCPM pays fractions of a cent while every `Compute Routes Pro` + `Places Autocomplete` workflow costs `$0.01–$0.05+`.
 

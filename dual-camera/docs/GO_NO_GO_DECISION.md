@@ -23,7 +23,7 @@
 ### Cons
 - **Sequential fallback expectation gap:** Tier-2/Tier-3 users on budget phones expecting simultaneous live dual video may leave 1-star reviews if 2-step capture isn't communicated clearly in screenshots/onboarding.
 - **Thermal & battery load:** Dual camera streaming + OpenGL compositing + HEVC encoding stresses mid-range chips on long recordings.
-- **Zero current revenue (Owner Override):** Per `2026-12-16` owner decision, Ads and Play Billing are intentionally deferred (`$0` direct income until retention and ratings are proven).
+- **Zero current revenue (Owner Override):** Per owner decision, Ads and Play Billing are intentionally deferred (`$0` direct income until retention and ratings are proven).
 
 ---
 

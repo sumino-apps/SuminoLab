@@ -45,6 +45,6 @@ Continue **Image Tools: Resize & Compress** as a standalone, 100% on-device imag
 | Demand | Massive evergreen utility (`10M+`–`25M+` category) | Strong organic potential |
 | Platform risk | Zero third-party cloud/social API dependency; 100% on-device | High independence |
 | Feasibility | R&D pipeline (`inSampleSize` + Binary Search) & M3 UI built | Stress-test 50+ photo batches |
-| Policy exposure | System Photo Picker (`PickMultipleVisualMedia`), MediaStore, Play 2026 sub rules | Audit live ads & Data Safety |
+| Policy exposure | System Photo Picker (`PickMultipleVisualMedia`), MediaStore, current Play sub rules | Audit live ads & Data Safety |
 | Monetization | Free core + Ads + `$1.99/mo`, `$9.99/yr`, `$19.99` Lifetime (`subscription.md`) | Verify live billing & eCPM |
 | Standalone fit | High-utility everyday workstation | Strong GO |

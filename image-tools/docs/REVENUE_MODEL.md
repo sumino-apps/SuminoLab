@@ -10,7 +10,7 @@ Actual live revenue, impressions, eCPM, and conversion for `com.sumino.imagetool
   - **Yearly:** `$9.99 / year` (Best Value)
   - **Lifetime:** `$19.99` one-time
 - **Premium Gates:** Unlimited batch sizes (`100+` images), Logo watermark overlay, Exact target byte budget, and Zero ads.
-- **Play 2026 Compliance Built-In:** 2-tap Google Play cancel link (`17A`), UPI/slow-bank `Payment pending` (`17C`), `Grace period` (`17D`), and `Nothing to restore` (`17B`).
+- **Play Subscription Compliance Built-In:** 2-tap Google Play cancel link (`17A`), UPI/slow-bank `Payment pending` (`17C`), `Grace period` (`17D`), and `Nothing to restore` (`17B`).
 
 ## Unit Economics Assessment
 
