@@ -45,6 +45,19 @@ The developer-page response was an older cached snapshot. Following the individu
 | Property Inspection & Report Maker *(Pre-Build Idea)* | [property-inspection-report-maker](../property-inspection-report-maker/MEMORY.md) |
 | Wi-Fi & Network Analyzer *(Pre-Build Idea)* | [wifi-network-analyzer](../wifi-network-analyzer/MEMORY.md) |
 | Field Service Manager *(Pre-Build Idea)* | [field-service-manager](../field-service-manager/MEMORY.md) |
+| Offline Voice Recorder & AI Transcriber *(Pre-Build Idea)* | [offline-voice-transcriber](../offline-voice-transcriber/MEMORY.md) |
+| Shift Work Calendar & Overtime Pay Calculator *(Pre-Build Idea)* | [shift-work-overtime-calculator](../shift-work-overtime-calculator/MEMORY.md) |
+| No-Cap Group Bill & Trip Expense Splitter *(Pre-Build Idea)* | [group-bill-trip-splitter](../group-bill-trip-splitter/MEMORY.md) |
+| Android Sheet Music Reader & PDF Setlist Stand *(Pre-Build Idea)* | [sheet-music-pdf-reader](../sheet-music-pdf-reader/MEMORY.md) |
+| Home Appliance, Warranty & Receipt Vault *(Pre-Build Idea)* | [home-warranty-appliance-vault](../home-warranty-appliance-vault/MEMORY.md) |
+| Offline Pet Care & Vet Record Manager *(Pre-Build Idea)* | [pet-care-vet-record-manager](../pet-care-vet-record-manager/MEMORY.md) |
+| Offline Neural TTS Book & Document Reader *(Pre-Build Idea)* | [offline-neural-tts-reader](../offline-neural-tts-reader/MEMORY.md) |
+| Offline Video Auto-Captions & SRT Studio *(Pre-Build Idea)* | [offline-video-auto-captions](../offline-video-auto-captions/MEMORY.md) |
+| Multi-Marketplace Seller Profit & Fee Calculator *(Pre-Build Idea)* | [ecommerce-seller-profit-calculator](../ecommerce-seller-profit-calculator/MEMORY.md) |
+| Musician Slow-Downer, Pitch Shifter & A-B Loop Studio *(Pre-Build Idea)* | [musician-audio-speed-pitch-looper](../musician-audio-speed-pitch-looper/MEMORY.md) |
+| Offline Trip Itinerary, Document Vault & Smart Packing List *(Pre-Build Idea)* | [offline-trip-itinerary-packing](../offline-trip-itinerary-packing/MEMORY.md) |
+| Pool, Spa & Aquarium Water Chemistry & Dosing Calculator *(Pre-Build Idea)* | [pool-aquarium-water-chemistry](../pool-aquarium-water-chemistry/MEMORY.md) |
+| Visual Garden Bed Planner & Unlimited Plant Care *(Pre-Build Idea)* | [garden-planner-plant-care](../garden-planner-plant-care/MEMORY.md) |
 
 ## Setup Scope
 
