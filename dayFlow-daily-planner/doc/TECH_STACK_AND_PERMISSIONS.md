@@ -1,6 +1,6 @@
 # Tech Stack and Permissions — DayFlow (Android)
 
-Checked: Dec 26, 2026. Reviews section 11 of the feature list and lists the Android risks found in research. Exact-alarm facts come from Android Developers (see `SOURCES.md`); other platform notes are from general Android knowledge and should be checked against the docs while building.
+Reviews section 11 of the feature list and lists the Android risks found in research. Exact-alarm facts come from Android Developers (see `SOURCES.md`); other platform notes are from general Android knowledge and should be checked against the docs while building.
 
 ## 1. Suggested stack (from the feature list) with review
 
@@ -18,7 +18,7 @@ Checked: Dec 26, 2026. Reviews section 11 of the feature list and lists the Andr
 Extra pieces to add:
 - **Boot receiver** (`RECEIVE_BOOT_COMPLETED`): alarms are cleared when the phone restarts, so re-set them on boot. Also re-set them when the time or time zone changes.
 - **java.time** for dates; store instants in UTC plus the zone id (time zone support from section 2).
-- **Backup:** Android Auto Backup can cover the Room database until optional sync (Pro, V2) is built.
+- **Backup:** Android Auto Backup + optional Google Drive SAF export can cover the Room database until optional sync (Pro, V2) is built.
 - **R8:** keep rules for anything using reflection or serialization (for example a JSON export/backup).
 
 ## 2. Exact alarms (most important risk)

@@ -1,7 +1,5 @@
 # Go / No-Go Decision — DayFlow (Android)
 
-Checked: Dec 26, 2026.
-
 ## Verdict
 
 **Go, but only as a narrow "Replan my day" planner. No-go as the all-in-one app in the feature list.**
@@ -25,7 +23,7 @@ Checked: Dec 26, 2026.
 "DayFlow" is already used by at least three Android apps and one iPhone app:
 - "Day Flow: To Do List & Planner" (Android), about 8.2K installs, 3.38 rating
 - "DayFlow: Atomic Habits, Goals" (Android), 62 installs
-- "DayFlow: Daily Routine Planner" (Android), launched Aug 2026
+- "DayFlow: Daily Routine Planner" (Android), recently launched
 - "Day Flow: AI Daily Planner" by ZipoApps (iPhone), 3.1K ratings
 
 **Pick a different name.**

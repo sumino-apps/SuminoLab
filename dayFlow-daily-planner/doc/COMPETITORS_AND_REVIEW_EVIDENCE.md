@@ -1,6 +1,6 @@
 # Competitors and Review Evidence — DayFlow (Android)
 
-Checked: Dec 26, 2026. Sources in `SOURCES.md`.
+Sources in `SOURCES.md`.
 
 ## 1. Short summary
 
@@ -15,7 +15,7 @@ Checked: Dec 26, 2026. Sources in `SOURCES.md`.
 | Forest | 50M+ | 4.28 (770K) | Free with ads | Focus timer | AppBrain |
 | Todoist | 49.9M | 4.63 (307K) | Pro $7/month or $60/year | To-do list | AppGoblin, Todoist |
 | Google Tasks | 41.6M | 4.66 (623K) | Free | Simple to-do | AppGoblin |
-| Me+ Lifestyle Routine | 23.9M | 4.71 (866K) | Subscription | Routines and habits, launched June 2023 | AppGoblin |
+| Me+ Lifestyle Routine | 23.9M | 4.71 (866K) | Subscription | Routines and habits | AppGoblin |
 | TickTick | 10M+ | 4.61 (160K) | $49.99/year (was $35.99) | Tasks, calendar, habits, Pomodoro | AppBrain, Techpresso |
 | Any.do | 10M+ | 4.4 (506K) | Subscription | Tasks and calendar | Google Play |
 | HabitNow | 5M+ | 4.76 (developer avg.) | Subscription | Habits and routines | AppBrain |
@@ -24,6 +24,7 @@ Checked: Dec 26, 2026. Sources in `SOURCES.md`.
 | Structured | 1M+ | 4.54 (31K) | Pro $2.99/month, $29.99/year, $99.99 lifetime | Visual timeline, "Replan" on Pro | AppBrain, Saner.ai |
 | FlowSavvy | 50K+ | 4.6 (814) | Free + Pro | AI auto-scheduling, rebuilds the plan | Google Play |
 | Motion | not checked | not checked | $19–29/month | AI auto-scheduling, desktop first | Morgen |
+| Morgen | not checked | not checked | $15–30/month | Unified calendars + AI time-blocking, no permanent free tier | Morgen |
 | Sunsama | not checked | not checked | $17–22/month | Daily planning ritual, mobile app is view-only | Morgen |
 | Exoplan | iPhone only | 3.6 (11) | $9.99/month, $59.99/year | Energy-aware calendar | App Store |
 

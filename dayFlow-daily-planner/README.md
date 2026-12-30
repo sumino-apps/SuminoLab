@@ -1,7 +1,6 @@
 # DayFlow Research (Android adaptive daily planner)
 
-Checked: Dec 26, 2026. Same content as the Claude Doc "DayFlow research: adaptive daily planner", split by topic, plus a review of every point in the DayFlow feature list.
-Install and rating numbers come from AppBrain, AppGoblin and Google Play pages (see `SOURCES.md`). Some pages were cached copies saved between Oct and Dec 2026, so live numbers may differ a little.
+Checked against live/cached AppBrain, AppGoblin, and Google Play pages (see `SOURCES.md`). Same content as the Claude Doc "DayFlow research: adaptive daily planner", split by topic, plus a review of every point in the DayFlow feature list. Because some store snapshots were cached, live install and rating numbers may differ slightly.
 
 | File | What is inside |
 |---|---|

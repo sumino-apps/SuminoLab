@@ -1,6 +1,6 @@
 # Market Research and Gaps — DayFlow (Android)
 
-Checked: Dec 26, 2026. Sources in `SOURCES.md`.
+Sources in `SOURCES.md`.
 
 ## 1. Common features vs real gaps
 
@@ -55,11 +55,11 @@ Search volume numbers were not available from free tools, so demand is judged fr
 ## 3. How hard it is to rank as a solo developer
 
 Hard but not closed. New planners do break in, but the winners own one clear idea.
-- Me+ launched June 2023 and has 23.9M installs, but it is a funded company.
-- Tiimo, an 11-person team, won iPhone App of the Year 2025 by being the best visual planner for ADHD users (RevenueCat).
+- Me+ launched and grew rapidly to 23.9M installs, backed by a funded company.
+- Tiimo, an 11-person team, won an iPhone App of the Year award by being the best visual planner for ADHD users (RevenueCat).
 
 Points:
 - **Search alone will not carry you.** Head keywords are at difficulty 70–79.
-- **New apps in India are not planners.** In India's top 30 new free productivity apps (AppBrain, Dec 26), only one is a daily planner, with about 1.1K installs. Growth there comes from AI and utility apps.
+- **New apps in India are not planners.** In India's top 30 new free productivity apps (AppBrain), only one is a daily planner, with about 1.1K installs. Growth there comes from AI and utility apps.
 - **What works for small teams:** one audience (ADHD users, students or freelancers), one method, reply to every review, update the listing monthly (Sonar).
 - **Outside traffic matters more than for utilities.** Short videos of "my day fell apart, one tap fixed it" suit Reddit, YouTube Shorts and Instagram.

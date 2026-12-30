@@ -1,7 +1,5 @@
 # MVP Plan — DayFlow (Android)
 
-Checked: Dec 26, 2026.
-
 The MVP is one daily loop: plan the day, see if it fits, replan in one tap when it doesn't. Habits, routines, projects and sync wait until people use that loop.
 
 **Promise:** "Your day changed? Tap Replan." No red overdue counter, ever. Unfinished tasks get a new suggested slot instead.

@@ -1,6 +1,6 @@
 # Full Feature List Review — DayFlow (Android)
 
-Checked: Dec 26, 2026. This file goes through **every point** of the DayFlow feature list (sections 1 to 12) and says, for each one, how common it is, when to build it, and whether it is Free or Pro. Competitor facts come from `COMPETITORS_AND_REVIEW_EVIDENCE.md` and `MARKET_RESEARCH_AND_GAPS.md`.
+This file goes through **every point** of the DayFlow feature list (sections 1 to 12) and says, for each one, how common it is, when to build it, and whether it is Free or Pro. Competitor facts come from `COMPETITORS_AND_REVIEW_EVIDENCE.md` and `MARKET_RESEARCH_AND_GAPS.md`.
 
 **Version key**
 - **MVP:** first release, the daily "plan → check fit → Replan" loop

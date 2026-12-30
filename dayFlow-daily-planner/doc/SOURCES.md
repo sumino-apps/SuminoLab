@@ -1,6 +1,6 @@
 # Sources — DayFlow Research
 
-Read on Dec 26, 2026. Some pages were cached copies saved between Oct and Dec 2026. Install and rating figures from AppBrain, AppGoblin and Google Play can lag the live store by a few weeks.
+Install and rating figures from cached AppBrain, AppGoblin, and Google Play pages can lag the live store by a few weeks.
 
 ## Store and app data
 - AppBrain, Structured: https://www.appbrain.com/app/structured-daily-planner/io.unorderly.structured
@@ -35,7 +35,7 @@ Read on Dec 26, 2026. Some pages were cached copies saved between Oct and Dec 20
 ## ASO and monetization
 - Sonar, productivity ASO guide for Google Play: https://trysonar.app/aso-guides/productivity/android
 - Adapty, productivity subscription benchmarks: https://adapty.io/blog/markdown/productivity-app-subscription-benchmarks.md
-- RevenueCat, State of Subscription Apps 2026 productivity: https://www.revenuecat.com/state-of-subscription-apps-2026-productivity
+- RevenueCat, State of Subscription Apps productivity: https://www.revenuecat.com/state-of-subscription-apps-2026-productivity
 - RevenueCat, Tiimo App of the Year: https://www.revenuecat.com/blog/growth/tiimo-app-of-the-year
 
 ## Android platform

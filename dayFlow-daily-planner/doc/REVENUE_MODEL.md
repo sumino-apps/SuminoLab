@@ -1,6 +1,6 @@
 # Revenue Model — DayFlow (Android)
 
-Checked: Dec 26, 2026. Sources in `SOURCES.md`.
+Sources in `SOURCES.md`.
 
 Productivity apps earn through subscriptions, not ads, and pay best in the US and Europe. Indian users convert far less, so launch for an English-speaking global audience with lower local prices for India.
 
@@ -27,6 +27,7 @@ Productivity apps earn through subscriptions, not ads, and pay best in the US an
 | Todoist | $7/month or $60/year |
 | Exoplan | $9.99/month, $59.99/year |
 | Sunsama | $17–22/month |
+| Morgen | $15–30/month |
 | Motion | $19–29/month |
 
 ## 3. Suggested pricing

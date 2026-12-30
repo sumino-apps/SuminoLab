@@ -62,7 +62,7 @@ The developer-page response was an older cached snapshot. Following the individu
 | SaveBox – Universal Save Anything *(Pre-Build Spec)* | [savebox-universal-save-anything](../savebox-universal-save-anything/MEMORY.md) |
 | Audio Toolkit – All-in-One Audio Tools *(Pre-Build Spec)* | [audio-toolkit-all-in-one](../audio-toolkit-all-in-one/MEMORY.md) |
 | Image Toolkit – All-in-One Image Tools *(Pre-Build Spec)* | [image-toolkit-all-in-one](../image-toolkit-all-in-one/MEMORY.md) |
-| DayFlow – Adaptive Daily Planner *(Pre-Build Spec)* | [dayflow-adaptive-daily-planner](../dayflow-adaptive-daily-planner/MEMORY.md) |
+| DayFlow – Adaptive Daily Planner *(Pre-Build Spec — Rename Needed)* | [dayFlow-daily-planner](../dayFlow-daily-planner/MEMORY.md) |
 | Video Toolkit – All-in-One Video Tools *(Pre-Build Spec)* | [video-toolkit-all-in-one](../video-toolkit-all-in-one/MEMORY.md) |
 | HomeStock – Smart Household Manager *(Pre-Build Spec)* | [homestock-smart-household-manager](../homestock-smart-household-manager/MEMORY.md) |
 
