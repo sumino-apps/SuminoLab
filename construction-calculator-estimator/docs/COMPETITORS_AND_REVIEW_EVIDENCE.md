@@ -1,10 +1,17 @@
 # Competitors and Review Evidence: Construction Calculator & Estimator
 
-| App | Scale & Market Fit | Core Strengths | Verified User Complaints | Pricing Model |
-| :--- | :--- | :--- | :--- | :--- |
-| **Joist** | Hundreds of thousands of active contractors | Fast on-site PDF estimates, invoices, contracts, digital customer signatures, clean trade flow | **Heavy internet/cloud dependency fails in basements & rural sites**; subscription cancellation friction; lacks built-in material calculators / takeoffs / crew time-tracking | Freemium + 14-day trial + Pro/Elite subscriptions |
+## 1. Benchmark Matrix (Verified Google Play & SaaS Landscape)
 
-## Key Strategic Takeaways
-1. **Solve *Joist*'s Fatal Offline Bug:** Local Room database + offline PDF generation means zero spinners in basements or rural builds.
-2. **Bundle Material Takeoffs Directly Into Quotes:** Contractors save switching between a separate construction calculator app and an estimating app.
-3. **Offer Both Fair Monthly AND Lifetime Solo Options:** Win over tradesmen who resent recurring SaaS traps.
+| App / Segment | Scale & Rating | Pricing & Monetization Model | Core Strengths | Verified User Complaints & Exploitable Gaps |
+| :--- | :--- | :--- | :--- | :--- |
+| **Joist** | `1M+` Android downloads (`1.3M+` global pros), `~4.7–4.9★` (`13.6K+` reviews) | **14-day trial**; Basics `~$8–$9.99/mo` (**5 docs/mo cap**); Pro `~$14–$16.99/mo`; Elite `~$31.99–$32/mo`; Run `~$58–$100+/mo` (QuickBooks/AI extra) | Fast truck/jobsite quotes, branded PDFs, digital signatures, 1-tap invoice, card payments | **Cloud dependency fails in basements/rural sites**; **locked accounts trap past client/estimate data if subscription lapses**; tightened free tier; slow human billing support & sync/PDF glitches; **lacks material calculators** |
+| **Construction Master Pro Calc** | `100K+` downloads, `~4.7★` (`10.7K+` reviews) | Shifted from historical **`~$19.99` one-time** to **14-day trial + recurring monthly/annual sub** *(niche industrial peers like HeavyCalc Pro stay `$24.99–$29.99` flat)* | Gold-standard `ft-in` fraction math, rafters/stairs/slope, concrete/brick/lumber, trig, Bosch laser support | **Severe "Subscription Fatigue" backlash** (users hate paying yearly forever for an offline calculator & abandon app for physical calculators/one-time apps); **no quote or client PDF builder** |
+| **Handyman Calculator & Estimator Hybrids** | `1K–100K+` downloads, `~4.2–4.6★` | Basic calculators free (estimate count capped) + **`$5–$15/mo` Pro** for logo PDFs, labor markup & tax | Bridges tape math -> simple line-item quotes offline | **Surprise paywalls locking PDF generation**; dated/clunky jobsite UIs; **inaccurate/rigid pre-loaded material price databases**; phone-to-tablet sync data loss |
+| **India Civil & Concrete Calculators** (*Civil Calculation*, *Concrete Calculator A1 PRO*) | Up to `100K+` downloads (India Play Store) | Free core calculators w/ **banner + frequent interstitial video ads**; IAP "Turbo/Pro" for BOQ, BBS & ad-free PDF | Fast basic concrete, slab & brick quantities for civil students & supervisors | **Intrusive mid-calculation ads** when switching calculators; **non-IS 456 / IS 10262 global mix ratios**; metric ↔ Indian imperial (`CFT` / `brass`) glitches; **PDF export crashes on budget Android phones** |
+
+## 2. Five Strategic Rules Derived from Competitor Failures
+1. **Never Lock Out Past Data If Pro Expires:** Directly beat *Joist*'s most painful billing complaint—users always keep read & CSV/PDF export access to estimates they already created.
+2. **Offer a True One-Time Lifetime Option Alongside Monthly/Annual:** Directly captures tradesmen fleeing *Construction Master Pro*'s subscription fatigue.
+3. **Zero Mid-Calculation Interstitial Ads:** Directly beats India *Civil Calculation* apps—never interrupt someone measuring a slab or quoting in front of a homeowner.
+4. **User-Owned Local Rate Book (No Broken "Live Material Prices"):** Handyman apps fail when they hardcode wrong regional prices; let contractors set & save their own local material/labor rates in 60 seconds.
+5. **Dual Regional Calculation Standards:** Native **US Imperial** (`ft-in-sixteenths`, `cu yd`) AND **India/Metric** (`m³`, **IS 456 / IS 10262** `50kg` bag mixes, `sq ft`, `CFT`, `brass`) presets, plus OOM-safe `PdfDocument` generation tested on budget phones.

@@ -65,6 +65,25 @@ The developer-page response was an older cached snapshot. Following the individu
 | DayFlow – Adaptive Daily Planner *(Pre-Build Spec — Rename Needed)* | [dayFlow-daily-planner](../dayFlow-daily-planner/MEMORY.md) |
 | Video Toolkit – All-in-One Video Tools *(Pre-Build Spec)* | [video-toolkit-all-in-one](../video-toolkit-all-in-one/MEMORY.md) |
 | HomeStock – Smart Household Manager *(Pre-Build Spec)* | [homestock-smart-household-manager](../homestock-smart-household-manager/MEMORY.md) |
+| Circadian Energy, Caffeine Cutoff & Smart Wake *(Pre-Build Idea)* | [circadian-energy-smart-wake](../circadian-energy-smart-wake/MEMORY.md) |
+| Active Recall & Micro-Memory Engine *(Pre-Build Idea)* | [active-recall-micro-memory](../active-recall-micro-memory/MEMORY.md) |
+| Smart Typing Vault & Dynamic Quick-Paste Brain *(Pre-Build Idea)* | [smart-typing-snippet-vault](../smart-typing-snippet-vault/MEMORY.md) |
+| Natural-Language CalcPad & Decision Notebook *(Pre-Build Idea)* | [natural-language-calcpad](../natural-language-calcpad/MEMORY.md) |
+| Screen Posture, 20-20-20 Eye & Desk Mobility Guard *(Pre-Build Idea)* | [screen-posture-eye-guard](../screen-posture-eye-guard/MEMORY.md) |
+| Low-Stimulus Task Unsticker & Anti-Shame Focus Suite *(Pre-Build Idea)* | [adhd-task-unsticker-focus](../adhd-task-unsticker-focus/MEMORY.md) |
+| Off-Grid Solar, Inverter & Battery Load Simulator *(Pre-Build Idea)* | [offgrid-solar-load-simulator](../offgrid-solar-load-simulator/MEMORY.md) |
+| 3D Print True-Cost & Filament Spool Manager *(Pre-Build Idea)* | [3d-print-cost-spool-manager](../3d-print-cost-spool-manager/MEMORY.md) |
+| 2D Sheet-Goods & Plywood Cut-List Nesting Optimizer *(Pre-Build Idea)* | [sheet-cutlist-nesting-optimizer](../sheet-cutlist-nesting-optimizer/MEMORY.md) |
+| Niche Sport Multi-Phase Round & Progression Lab *(Pre-Build Idea)* | [niche-sport-round-progression](../niche-sport-round-progression/MEMORY.md) |
+| Offline Storage Hygiene & Large-Media Shrink Lab *(Pre-Build Idea)* | [offline-storage-hygiene-cleaner](../offline-storage-hygiene-cleaner/MEMORY.md) |
+| Apprentice & Trade License Hour Logger *(Pre-Build Idea)* | [apprentice-trade-hour-logger](../apprentice-trade-hour-logger/MEMORY.md) |
+| Equipment Rental & Tool Return Tracker *(Pre-Build Idea)* | [equipment-rental-tool-tracker](../equipment-rental-tool-tracker/MEMORY.md) |
+| Migraine & Barometric Pressure Trigger Diary *(Pre-Build Idea)* | [migraine-pressure-trigger-diary](../migraine-pressure-trigger-diary/MEMORY.md) |
+| Perimenopause & Menopause Symptom Vault *(Pre-Build Idea)* | [menopause-symptom-vault](../menopause-symptom-vault/MEMORY.md) |
+| Co-Parenting Custody, Expense & Neutral Log *(Pre-Build Idea)* | [coparenting-custody-expense-log](../coparenting-custody-expense-log/MEMORY.md) |
+| Subcontractor Lien Waiver & Milestone Vault *(Pre-Build Idea)* | [subcontractor-lien-waiver-vault](../subcontractor-lien-waiver-vault/MEMORY.md) |
+| On-Site Micro-Invoice & Instant QR Receipt *(Pre-Build Idea)* | [onsite-micro-invoice-qr-receipt](../onsite-micro-invoice-qr-receipt/MEMORY.md) |
+| Offline AI Document & Note Utility (LiteRT-LM) *(Pre-Build Idea)* | [offline-ai-document-workspace](../offline-ai-document-workspace/MEMORY.md) |
 
 ## Setup Scope
 

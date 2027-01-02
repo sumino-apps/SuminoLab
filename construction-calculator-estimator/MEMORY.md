@@ -3,7 +3,7 @@
 ## Identity and Source
 
 - Developer: Sumino Apps (Pre-build concept — no repo or package ID created yet).
-- Reference Competitor Analyzed: **Joist**.
+- Reference Competitors Analyzed: **Joist** (`1M+`, `~4.7–4.9★`), **Construction Master Pro Calc** (`100K+`, `~4.7★`), **Handyman Calculator & Estimator hybrids** (`4.2–4.6★`), and **India Civil/Concrete Calculators** (`100K+`).
 - Evidence: Pre-build Play Store competitor, contractor job-site offline-gap analysis, monetization, and unit economics research.
 
 ## Initial Concept
@@ -16,7 +16,7 @@ General contractors, civil engineers, masons, tilers, painters, carpenters, subc
 
 ## Revenue Model
 
-Unbuilt. Freemium (free core material calculators + watermarked/limited quotes) + **Contractor Pro** (`$9.99–$14.99/mo` or `$39.99–$49.99` Lifetime Solo Pass in Tier-1; `₹299–₹599` Lifetime / `₹99/mo` India). `$0` server cost.
+Unbuilt. Freemium (unlimited free core calculators + 3 active estimates + zero mid-work ads) + **Contractor Pro** (`$7.99/mo`, `$49.99/yr`, or `$39.99–$49.99` Lifetime Solo in Tier-1; `₹99/mo` or `₹499` Lifetime India) + `$4.99` (`₹49`) 5-PDF Export Pack for occasional users. `$0` server cost.
 
 ## Owner Thoughts and Decisions
 
